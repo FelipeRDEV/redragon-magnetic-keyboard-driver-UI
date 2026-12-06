@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redragon Magnetic</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#111419;--bg2:#15181e;--side:#111419;--sideActive:#152535;--text:#e4e6ea;--muted:#86898e;--accent:#8ab4f8;--accentText:#a9bcda;
+  --panel:#3b4858;--key:#253141;--keyHover:#2d3b4d;--keySel:#194a75;--line:#414449;--line2:#2a2d33;
+  --trg:#cfe5fd;--rel:#dbbbea;--rtt:#ffb2a7;--fs:#9ccffc;--toggle:#9bc6fb;--bad:#ff8a80;--ok:#7ee2a8;
+  --font:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+select,option{background:#1a1e25;color:var(--text)}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:15px/1.35 var(--font)}
+body{display:grid;grid-template-rows:46px 1fr;grid-template-columns:210px 1fr;height:100vh;overflow:hidden}
+header{grid-column:1/3;display:flex;align-items:center;gap:12px;padding:0 14px}
+header .back{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:var(--accent);cursor:pointer}
+header .name{font-size:17px;font-weight:600;margin-left:6px}
+header .name small{color:var(--muted);font-weight:400;margin-left:8px;font-size:12px}
+header .right{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted)}
+.ico{width:22px;height:22px;fill:currentColor}
+.iconbtn{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:var(--text);cursor:pointer}
+.iconbtn:hover{background:#1e222a}
+nav{padding:4px 10px;display:flex;flex-direction:column;position:relative}
+nav .group{display:flex;align-items:center;gap:8px;padding:9px 8px;font-size:13px;font-weight:600;color:var(--text)}
+nav .item{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 22px;font-size:13px;color:var(--muted);border-radius:6px;cursor:pointer}
+nav .item:hover{background:#171b22}
+nav .item.on{color:var(--accent);background:var(--sideActive)}
+nav .item .ico{width:18px;height:18px}
+nav .item.top{padding-left:8px;color:var(--text)}
+nav .item.top.on{color:var(--accent)}
+nav .badge{background:#b3261e;color:#fff;font-size:8px;padding:1px 4px;border-radius:3px;margin-left:auto;font-weight:700}
+#save{position:absolute;left:14px;bottom:14px;width:150px;height:34px;border-radius:17px;background:#191c21;border:0;color:#9aa6b8;font:600 14px var(--font);display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+#save:hover{background:#20242c;color:var(--text)}
+#save.dirty{background:var(--accent);color:#0b1a2b}
+#save.dirty:hover{filter:brightness(1.08)}
+main{overflow:auto;position:relative;padding:8px 240px 24px 24px}
+.page{display:none}.page.on{display:block}
+/* ---- tabs de perfil ---- */
+.tabs{display:flex;align-items:center;justify-content:center;gap:6px;margin:6px 0 10px;position:relative}
+.tabs .tab{font-size:12px;color:var(--muted);padding:6px 10px;border-bottom:2px solid transparent;cursor:pointer}
+.tabs .tab.on{color:var(--accent);border-color:var(--accent)}
+.tabs .refresh{color:var(--accent);margin-right:10px;cursor:pointer}
+.tabs .rot{position:absolute;right:0;top:0}
+/* ---- teclado ---- */
+#kbwrap{display:flex;justify-content:center}
+#kb{position:relative;width:min(100%,1020px);aspect-ratio:18.3/6.45;background:var(--panel);border-radius:6px;padding:10px;box-shadow:inset 0 0 0 1px #46556a}
+.key{position:absolute;border-radius:6px;background:var(--key);overflow:hidden;cursor:pointer;transition:background .12s;box-shadow:0 1px 0 #1b2430}
+.key:hover{background:var(--keyHover)}
+.key.sel{background:var(--keySel)}
+.key.unmapped{opacity:.5;cursor:default}
+.key .fill{position:absolute;left:0;right:0;top:0;height:0;background:rgba(155,198,251,.28);transition:height .025s linear}
+.key.pressed{background:#1f5f9e}
+.key.pressed .fill{background:rgba(207,229,253,.45)}
+.key .lab{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;font-weight:600;pointer-events:none}
+.key .sub{position:absolute;left:5px;bottom:2px;font-size:9px;color:#aab6c6;pointer-events:none}
+.key .sub.bad{color:var(--bad)}
+.key .dirtydot{position:absolute;right:5px;top:4px;width:6px;height:6px;border-radius:50%;background:#ffd166;display:none}
+.key.dirty .dirtydot{display:block}
+.key .actline{position:absolute;left:0;right:0;height:1px;background:var(--trg);opacity:.55;pointer-events:none}
+.kbtools{display:flex;gap:8px;justify-content:center;margin-top:8px;font-size:12px;color:var(--muted);align-items:center}
+.kbtools button{font-size:12px;padding:5px 10px}
+/* ---- controles analógicos ---- */
+#analog{display:flex;justify-content:center;gap:18px;margin-top:22px;align-items:flex-start;flex-wrap:wrap}
+.vgroup{display:flex;gap:10px;align-items:flex-start}
+.vbar{position:relative;width:12px;height:150px;border-radius:6px;background:#12151a;border:1px solid #2a2e36}
+.vbar .vfill{position:absolute;left:0;right:0;top:0;height:0;background:var(--fs);border-radius:6px 6px 0 0;transition:height .025s linear}
+.vbar .vfill.purple{background:var(--rel)}
+.vbar .mark{position:absolute;left:-2px;right:-2px;height:2px;background:var(--trg)}
+.vbar .handle{position:absolute;left:-4px;width:20px;height:10px;margin-top:-5px;border-radius:4px;background:var(--trg);cursor:ns-resize;box-shadow:0 0 0 2px #111419}
+.vbar .handle.rel{background:var(--rel)}.vbar .handle.rtt{background:var(--rtt)}.vbar .handle.fs{background:var(--fs)}
+.vbar .tag{position:absolute;left:24px;z-index:2;transform:translateY(-50%);font-size:10px;padding:1px 4px;border:1px solid #6b6f78;border-radius:3px;background:#2c2d32;color:#ddd;white-space:nowrap;pointer-events:none}
+.vbar .tag::before{content:"";position:absolute;left:-10px;top:50%;width:9px;height:1px;background:#c33}
+.fields{display:flex;flex-direction:column;gap:12px}
+.field{position:relative;width:132px;height:44px;border:1px solid var(--line);border-radius:4px;padding:11px 10px 0 12px;display:flex;align-items:center;gap:6px;background:var(--bg)}
+.field legend{position:absolute;top:-8px;left:8px;background:var(--bg);padding:0 4px;font-size:10px;color:var(--muted)}
+.field input{width:60px;background:transparent;border:0;color:var(--text);font:600 15px var(--font);outline:0}
+.field .sw{width:14px;height:14px;border-radius:2px;margin-left:auto}
+.field .unit{font-size:13px;color:#c8ccd3}
+.field.ro input{color:#c8ccd3;font-weight:400}
+.lrow{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.lrow span{width:72px}.lrow input[type=range]{flex:1;accent-color:var(--toggle)}.lrow b{width:26px;text-align:right;color:var(--text)}
+.togrow{display:flex;align-items:center;gap:8px;font-size:13px;height:34px;margin-bottom:6px}
+.toggle{width:44px;height:24px;border-radius:12px;background:#313439;position:relative;cursor:pointer;transition:.15s;border:2px solid #5d6168}
+.toggle::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#8f949c;transition:.15s}
+.toggle.on{background:var(--toggle);border-color:var(--toggle)}
+.toggle.on::after{left:22px;background:#0b2a4a}
+.caption{font-size:13px;color:var(--text);margin-bottom:8px;white-space:nowrap}
+.caption b{font-weight:600}
+/* ---- gráfico ---- */
+#graphwrap{margin:22px auto 0;width:min(100%,1300px);border:1px solid #cdd3dc55;border-radius:3px;background:#111419;position:relative;height:150px}
+#graph{width:100%;height:100%;display:block}
+#graphtog{position:absolute;left:10px;top:8px}
+.bottombar{display:flex;justify-content:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+button{background:#1e2229;color:var(--text);border:0;border-radius:18px;padding:8px 16px;font:600 13px var(--font);cursor:pointer}
+button:hover{background:#2a2f38}
+button.blue{background:var(--keySel);color:#dbe8f7}
+button.blue:hover{filter:brightness(1.15)}
+button.warn{color:var(--bad)}
+/* ---- páginas simples ---- */
+.optrow{display:flex;align-items:center;justify-content:space-between;padding:12px 8px;max-width:1300px;margin:0 auto;font-size:15px}
+.optrow .field{width:160px}
+.optrow select{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:4px;padding:10px 12px;font:15px var(--font);width:160px}
+.fwbar{max-width:1300px;margin:8px auto 10px;background:#aebfd6;color:#1b2430;padding:10px 14px;border-radius:4px;font-size:17px;display:flex;align-items:center;gap:10px}
+.center{display:flex;justify-content:center;align-items:center;gap:14px;min-height:400px}
+.bigbtn{width:110px;height:68px;border-radius:4px;background:var(--keySel);display:grid;place-items:center;font-weight:600;cursor:pointer;color:#dbe8f7}
+.bigbtn:hover{filter:brightness(1.15)}
+#log{font:11px/1.45 Consolas,monospace;background:#0b0d11;border:1px solid var(--line2);border-radius:6px;padding:8px;height:200px;overflow:auto;white-space:pre-wrap;color:#9fe6b2;max-width:1300px;margin:10px auto}
+.tx{color:#8ab4ff}.rx{color:#9fe6b2}.err{color:var(--bad)}.inf{color:var(--muted)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;z-index:50}
+.modal.on{display:flex}
+.modal .box{background:#1a1e25;border:1px solid var(--line2);border-radius:10px;padding:20px;width:640px;max-width:95vw}
+.modal textarea{width:100%;height:130px;background:#0b0d11;color:var(--text);border:1px solid var(--line);border-radius:6px;font:12px Consolas,monospace;padding:8px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#2a2f38;padding:10px 16px;border-radius:8px;display:none;z-index:60}
+.hint{font-size:12px;color:var(--muted);text-align:center;margin-top:8px}
+.devcard{width:180px;height:240px;background:#1c2028;border-radius:4px;padding:16px;display:flex;flex-direction:column;font-size:13px;cursor:pointer}
+.devcard:hover{background:#222731}
+.devcard .t{font-weight:600;margin-bottom:auto}
+.devcard .c{color:var(--accent);text-align:center;margin-top:12px}
+.devcard.add{align-items:center;justify-content:center;font-size:17px;color:var(--accent)}
+.devcard.add .plus{width:48px;height:48px;border-radius:50%;background:var(--toggle);color:#0b1a2b;display:grid;place-items:center;font-size:34px;margin-bottom:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="back" id="btnBack" title="Dispositivos"><svg class="ico" viewBox="0 0 24 24"><path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg></div>
+  <div class="name"><span id="devName">Redragon Magnetic</span><small id="devSub">desconectado</small></div>
+  <div class="right">
+    <span id="liveStat">Live: —</span>
+    <div class="iconbtn" id="btnLog" title="Log"><svg class="ico" viewBox="0 0 24 24"><path d="M3 5h18v2H3zm0 6h18v2H3zm0 6h12v2H3z"/></svg></div>
+    <div class="iconbtn" id="btnGear" title="Opções"><svg class="ico" viewBox="0 0 24 24"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.7 7.7 0 0 0-1.7-1L15 3H9l-.4 2.9a7.7 7.7 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.7 7.7 0 0 0 1.7 1L9 21h6l.4-2.9a7.7 7.7 0 0 0 1.7-1l2.5 1 2-3.5zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg></div>
+  </div>
+</header>
+
+<nav>
+  <div class="group"><svg class="ico" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M4 4h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4zM4 10h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4zM4 16h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4z"/></svg>Configuração</div>
+  <div class="item on" data-page="analog"><svg class="ico" viewBox="0 0 24 24"><path d="M20 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zM9 8h2v2H9zm0 3h2v2H9zm-3-3h2v2H6zm0 3h2v2H6zm1 6V15h10v2zm5-3v-2h2v2zm0-3V8h2v2zm3 3v-2h2v2zm0-3V8h2v2z"/></svg>Tecla analógica</div>
+  <div class="item" data-page="light"><svg class="ico" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5h0v3h0zm0 17v3zm10-7h-3zM5 12H2zm14.1-7.1-2.1 2.1zM7 17l-2.1 2.1zm12.1 2.1L17 17zM7 7 4.9 4.9z" stroke="currentColor" stroke-width="2"/></svg>Iluminação</div>
+  <div class="item" data-page="calib"><svg class="ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm1-13h-2v6l5 3 1-1.7-4-2.3z"/></svg>Calibração</div>
+  <div class="item" data-page="test"><svg class="ico" viewBox="0 0 24 24"><path d="M9 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm8 0a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM1 19a6 6 0 0 1 16 0v2H1zm18 2v-2a7.9 7.9 0 0 0-2-5 5 5 0 0 1 6 5v2z"/></svg>Testar teclado</div>
+  <div class="group" style="margin-top:4px"><svg class="ico" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2"/></svg>Dispositivo</div>
+  <div class="item" data-page="options"><svg class="ico" viewBox="0 0 24 24"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.7 7.7 0 0 0-1.7-1L15 3H9l-.4 2.9a7.7 7.7 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.7 7.7 0 0 0 1.7 1L9 21h6l.4-2.9a7.7 7.7 0 0 0 1.7-1l2.5 1 2-3.5zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>Opções do dispositivo</div>
+  <div class="item" data-page="backup"><svg class="ico" viewBox="0 0 24 24"><path d="M13 3a9 9 0 0 0-9 9H1l3.9 3.9L8.8 12H6a7 7 0 1 1 2 4.9l-1.4 1.4A9 9 0 1 0 13 3zm-1 5v5l4.3 2.5.7-1.2-3.5-2.1V8z"/></svg>Backup e restauração</div>
+  <div class="item" data-page="map"><svg class="ico" viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 2v10h14V7zm2 2h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zM7 13h10v2H7z"/></svg>Mapa de teclas<span class="badge" id="mapBadge" style="display:none">!</span></div>
+  <button id="save"><svg class="ico" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M17 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7zm-5 16a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm3-10H5V5h10z"/></svg><span id="saveTxt">Salvar</span></button>
+</nav>
+
+<main>
+  <!-- ===== dispositivos ===== -->
+  <section class="page" id="page-devices">
+    <div class="center">
+      <div class="devcard add" id="btnConnect"><div class="plus">+</div>Conectar teclado</div>
+    </div>
+    <div class="hint">Feche o Redragon Driver (bandeja) antes. Chrome/Edge com WebHID.</div>
+  </section>
+
+  <!-- ===== tecla analógica ===== -->
+  <section class="page on" id="page-analog">
+    <div class="tabs">
+      <span class="refresh" id="btnRead" title="Ler do teclado"><svg class="ico" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M12 4V1L8 5l4 4V6a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg></span>
+      <span class="tab on" data-p="0">Perfil 0</span><span class="tab" data-p="1">Perfil 1</span><span class="tab" data-p="2">Perfil 2</span><span class="tab" data-p="3">Perfil 3</span>
+    </div>
+    <div id="kbwrap"><div id="kb"></div></div>
+    <div class="kbtools"><span id="selInfo">clique numa tecla · Shift+clique para várias</span><button id="btnAll">Selecionar todas</button><button id="btnNone">Limpar</button></div>
+
+    <div id="analog">
+      <!-- profundidade -->
+      <div class="vgroup">
+        <div class="vbar" id="depthBar"><div class="vfill" id="depthFill"></div><div class="mark" id="depthMark" style="top:30%"></div></div>
+        <div>
+          <div class="caption">Profundidade <b id="depthTxt">0.000mm</b></div>
+          <div class="fields">
+            <div class="field ro"><legend>Curso</legend><input value="3.400" readonly><span class="unit">mm</span></div>
+            <div class="field ro"><legend>Tecla</legend><input id="depthKey" value="—" readonly></div>
+          </div>
+        </div>
+      </div>
+      <!-- gatilho / dead zone -->
+      <div class="vgroup">
+        <div class="vbar" id="trgBar"><div class="vfill purple" id="trgFill" style="height:100%"></div><div class="handle" id="hTrg"><span class="tag">Trg</span></div></div>
+        <div class="fields">
+          <div class="field"><legend>Atuação (Trigger)</legend><input id="fAct" type="number" step="0.01" min="0.01" max="3.40"><span class="sw" style="background:var(--trg)"></span><span class="unit">mm</span></div>
+          <div class="field"><legend>Dead zone topo</legend><input id="fDzt" type="number" step="0.01" min="0" max="0.31"><span class="unit">mm</span></div>
+          <div class="field"><legend>Dead zone fundo</legend><input id="fDzb" type="number" step="0.01" min="0" max="0.31"><span class="unit">mm</span></div>
+        </div>
+      </div>
+      <!-- rapid trigger -->
+      <div class="vgroup">
+        <div class="vbar" id="rtBar"><div class="handle rel" id="hRtr"><span class="tag">RT Rel</span></div><div class="handle rtt" id="hRtp"><span class="tag">RT Trg</span></div></div>
+        <div>
+          <div class="togrow">Rapid Trigger <div class="toggle" id="tgRT"></div></div>
+          <div class="fields">
+            <div class="field"><legend>RT soltar (Release)</legend><input id="fRtr" type="number" step="0.01" min="0.01" max="3.40"><span class="sw" style="background:var(--rel)"></span><span class="unit">mm</span></div>
+            <div class="field"><legend>RT pressionar (Trigger)</legend><input id="fRtp" type="number" step="0.01" min="0.01" max="3.40"><span class="sw" style="background:var(--rtt)"></span><span class="unit">mm</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- modos -->
+      <div class="vgroup">
+        <div class="vbar"><div class="vfill" id="fsFill" style="height:100%;opacity:.9"></div><div class="handle fs" id="hFs" style="top:0"><span class="tag">RT</span></div></div>
+        <div>
+          <div class="togrow">RT contínuo <div class="toggle" id="tgCont"></div></div>
+          <div class="togrow">Bottom RT <div class="toggle" id="tgBottom"></div></div>
+          <div class="fields">
+            <div class="field"><legend>Tipo de switch</legend><input id="fSw" type="number" min="0" max="31" step="1"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="graphwrap"><canvas id="graph"></canvas><div class="toggle on" id="graphtog" title="gráfico em tempo real"></div></div>
+    <div class="bottombar">
+      <button id="btnApplySel">Aplicar à seleção</button>
+      <button id="btnApplyAll">Aplicar a todas as teclas</button>
+      <button id="btnPresets">Presets</button>
+      <button id="btnBackupQuick">Backup</button>
+    </div>
+    <div class="hint">Alterações ficam pendentes (ponto amarelo na tecla) até <b>Salvar</b> · Ctrl+Z desfaz, Ctrl+Y refaz · Bottom RT é global do perfil.</div>
+  </section>
+
+  <!-- ===== iluminação ===== -->
+  <section class="page" id="page-light">
+    <div style="display:flex;gap:18px;align-items:flex-start;max-width:1300px;margin:0 auto">
+      <div style="flex:1;min-width:0"><div id="kbwrap4"></div>
+        <div class="hint">Escolha a cor e clique nas teclas/zonas — cada clique pinta (e seleciona); mudar a cor repinta a seleção · Ctrl+Z desfaz · <b>Enviar cores</b> grava no teclado (ativa o modo Custom light).</div>
+        <div class="bottombar"><button id="btnLSelAll">Selecionar todas</button><button id="btnLSelNone">Limpar seleção</button><button id="btnPaintSel">Pintar seleção</button><button id="btnLightOff">Apagar tudo</button><button id="btnLightOffKeys">Apagar só as teclas</button><button id="btnLightRead">Ler do teclado</button><button class="blue" id="btnLightSend">Enviar cores</button></div>
+        <div id="zones" style="display:none"></div>
+        <div class="togrow" style="justify-content:center;margin-top:8px">Pré-visualizar efeito na página <div class="toggle on" id="tgPreview"></div></div>
+
+        
+        
+        <div class="bottombar" style="justify-content:flex-start"><label class="hint" style="display:none">nº do modo custom <input id="customModeN" type="number" min="0" max="255"></label><button id="btnTryModes" style="display:none">Testar modos</button><button id="btnLedMapClear">Limpar laterais/barra</button><span id="ledMapInfo" class="hint"></span><label class="hint" style="margin-left:10px;display:none"><input id="chkDD" type="checkbox"> usar comando 0xDD em vez de 0x0B</label></div>
+        <div id="extraLeds" style="display:none"></div></div>
+      <div class="fields" style="width:230px">
+        <div class="field" style="width:230px"><legend>Modo de luz (índice)</legend><select id="lMode" style="background:transparent;border:0;color:var(--text);font:600 14px var(--font);width:100%"></select></div>
+        <div class="lrow"><span>Brilho</span><input id="lBright" type="range" min="0" max="100"><b id="lBrightV">50</b></div>
+        <div class="lrow"><span>Velocidade</span><input id="lSpeed" type="range" min="0" max="4"><b id="lSpeedV">2</b></div>
+        <div class="lrow"><span>Direção</span><input id="lDir" type="range" min="0" max="3"><b id="lDirV">0</b></div>
+        <div class="togrow">Colorido (arco-íris) <div class="toggle" id="lColorful"></div></div>
+        <div class="field" style="width:230px"><legend>Cor</legend><input id="lColor" type="color" value="#ff0000" style="width:40px;height:26px;border:0;background:transparent;padding:0"><input id="lColorHex" value="#FF0000" style="width:90px"></div>
+        <button class="blue" id="btnLightApply">Aplicar modo</button>
+        <div class="hint" style="text-align:left">Modos conforme o driver original. A pré-visualização na página é ilustrativa.</div>
+      </div>
+    </div>
+  </section>
+  <section class="page" id="page-calib">
+    <div class="center" style="flex-direction:column;gap:14px;min-height:300px">
+      <div style="max-width:680px;text-align:center;color:var(--muted)">Selecione as teclas que quer calibrar (clique / Shift+clique, ou todas). Ao iniciar, o teclado entra no modo de calibração (luz vermelha/amarela) — <b>pressione cada tecla selecionada até o fundo</b>; ela fica verde aqui quando reportar o fundo. Depois clique em Concluir. Teclas não pressionadas mantêm a calibração anterior.</div>
+      <div class="bottombar"><button id="btnCalAll">Selecionar todas</button><button id="btnCalNone">Limpar</button><button class="blue" id="btnCalStart">Calibrar selecionadas</button><button id="btnCalStop">Concluir (sair do modo)</button><span id="calInfo" class="hint"></span></div>
+      <div id="kbwrap5" style="width:100%;display:flex;justify-content:center"></div>
+      <div class="hint">Durante a calibração as teclas que já reportaram fundo ficam marcadas em verde.</div>
+      <div id="calLog" style="width:min(100%,1020px);height:160px;overflow:auto;background:#0b0d11;border:1px solid var(--line2);border-radius:6px;padding:8px;font:12px/1.5 Consolas,monospace;color:#9fe6b2"></div>
+    </div>
+  </section>
+
+  <!-- ===== testar ===== -->
+  <section class="page" id="page-test">
+    <div class="hint" style="margin:0 0 10px">Pressione as teclas: a barra mostra o curso em tempo real.</div>
+    <div id="kbwrap2" style="display:flex;justify-content:center"></div>
+  </section>
+
+  <!-- ===== opções ===== -->
+  <section class="page" id="page-options">
+    <div class="fwbar">Firmware do dispositivo <b id="fwTxt">—</b></div>
+    <div class="optrow"><span>Taxa de report (índice 0–4)</span><div class="field"><legend>(0, 15)</legend><input id="oRate" type="number" min="0" max="15"></div></div>
+    <div class="optrow"><span>Tick rate</span><div class="field"><legend>(0, 2)</legend><input id="oTick" type="number" min="0" max="15"></div></div>
+    <div class="optrow"><span>Debounce</span><div class="field"><legend>(0, 7)</legend><input id="oDeb" type="number" min="0" max="7"></div></div>
+    <div class="optrow"><span>Tachyon mode</span><div class="toggle" id="oTachyon"></div></div>
+    <div class="optrow"><span>Actuation check</span><div class="toggle" id="oActCheck"></div></div>
+    <div class="optrow"><span>Dead zone global</span><div class="toggle" id="oDz"></div></div>
+    <div class="optrow"><span class="inf" id="cfgHex" style="font:12px Consolas,monospace;color:var(--muted)"></span><button class="warn" id="btnFactory">Reset de fábrica</button></div>
+  </section>
+
+  <!-- ===== backup ===== -->
+  <section class="page" id="page-backup">
+    <div class="center"><div class="bigbtn" id="btnBackup">Backup</div><div class="bigbtn" id="btnRestore">Restaurar</div></div>
+    <input id="fileRestore" type="file" accept=".json" style="display:none">
+  </section>
+
+  <!-- ===== mapa ===== -->
+  <section class="page" id="page-map">
+    <div class="hint" style="margin-bottom:12px">Clique numa tecla do desenho: a página acende um padrão nos LEDs e você responde se ela está acesa ou apagada (7 vezes) — sem toques, 100% confiável. Shift+clique para digitar o índice. Ou use os mapeamentos em lote abaixo.</div>
+    <div class="bottombar"><button class="blue" id="btnLedGuided">Mapear pelas luzes (1 toque por tecla)</button><button id="btnAutoMap">Mapear por atuação (7 rodadas)</button><button id="btnEditMap">Editar manualmente</button><button class="warn" id="btnClearMap">Limpar mapeamento</button></div>
+    <div id="kbwrap3" style="display:flex;justify-content:center;margin-top:16px"></div>
+  </section>
+
+  <!-- ===== log ===== -->
+  <section class="page" id="page-log">
+    <div class="bottombar" style="justify-content:flex-start"><button id="btnClearLog">Limpar</button><label style="font-size:13px;color:var(--muted)"><input id="chkHex" type="checkbox"> mostrar hex TX/RX</label></div>
+    <div id="log"></div>
+  </section>
+</main>
+
+<div id="history" style="position:fixed;right:12px;top:56px;width:210px;max-height:60vh;overflow:auto;background:#15181e;border:1px solid var(--line2);border-radius:10px;padding:10px;font-size:12px;z-index:5"></div>
+<style>#history .h{padding:4px 6px;border-radius:5px;cursor:pointer;color:var(--text)}#history .h:hover{background:#242a36}#history .fut{color:var(--muted);font-style:italic}#history .now{color:var(--accent);cursor:default}#history .none{color:var(--muted);cursor:default}</style>
+<div id="modal" class="modal"><div class="box" id="modalBox"></div></div>
+<div id="toast"></div>
+
+<script>
+/* ===================== protocolo (mesmo do redragon_protocol.py) ===================== */
+const VID=0x19F5, NUM_KEYS=128, STRIDE=0x400, TRAVEL=340, CHUNK=56;
+const CMD={BEGIN:0x01,END:0x02,STATUS:0x04,READ_CFG:0x05,WRITE_CFG:0x06,READ_PERF:0xA0,WRITE_PERF:0xA1,FACTORY:0xEE};
+function buildPacket(cmd,len=0,addr=0,data=new Uint8Array(0)){ const b=new Uint8Array(64); b[0]=0x55;b[1]=cmd;b[4]=len&0xff;b[5]=addr&0xff;b[6]=(addr>>8)&0xff; b.set(data,8); let s=0; for(let i=4;i<64;i++) s+=b[i]; b[3]=s&0xff; return b; }
+class KeyPerf{
+  constructor(o={}){Object.assign(this,{sw:1,mode:1,act:100,rtp:20,rtr:20,dzt:0,dzb:0,flags:0xA0},o)}
+  static from(b){ return new KeyPerf({sw:b[0]&0x1f,flags:b[0]&0xe0,mode:b[1],act:((b[3]<<8|b[2])&0x1ff)+1,rtp:((b[5]<<8|b[4])&0x1ff)+1,dzt:(b[5]>>1)&0x1f,rtr:((b[7]<<8|b[6])&0x1ff)+1,dzb:(b[7]>>1)&0x1f}); }
+  bytes(){ const a=Math.min(Math.max(this.act,1),512)-1,p=Math.min(Math.max(this.rtp,1),512)-1,r=Math.min(Math.max(this.rtr,1),512)-1;
+    return new Uint8Array([(this.flags&0xe0)|(this.sw&0x1f),this.mode&0xff,a&0xff,(a>>8)&1,p&0xff,((p>>8)&1)|((this.dzt&0x1f)<<1),r&0xff,((r>>8)&1)|((this.dzb&0x1f)<<1)]); }
+  empty(){ return this.bytes().every(x=>x===0); } clone(){ return new KeyPerf(this); }
+}
+const hex=u8=>Array.from(u8,x=>x.toString(16).padStart(2,"0")).join(" ");
+const mm=u=>(u/100).toFixed(2), mm3=u=>(u/100).toFixed(3);
+class Keyboard{
+  constructor(dev){ this.dev=dev; this.pending=null; this.onLive=null; dev.addEventListener("inputreport",e=>this._rx(e)); }
+  _rx(e){ const d=new Uint8Array(e.data.buffer,e.data.byteOffset,e.data.byteLength);
+    if(d[0]===0xAA){ if(this.pending&&d[1]===this.pending.cmd){ const p=this.pending; this.pending=null; p.resolve(d);} if(ui.hexlog) log("RX "+hex(d),"rx"); return; }
+    if(d[0]===0xA0){ if(ui.hexlog) log("LIVE "+hex(d.subarray(0,24)),"rx"); this.onLive&&this.onLive(d); return; }
+    if(d[0]===0xA1){ log(`evento do teclado: fn=${d[1]} perfil=${d[6]} luz=${d[12]}`,"inf"); if(d[6]<4&&d[6]!==S.profile){ setProfile(d[6]); } else if(S.cfg[8]!==d[12]){ S.cfg[8]=d[12]; lightToUi(); } return; }
+    if(ui.hexlog) log("RX? "+hex(d),"rx"); }
+  async send(cmd,len=0,addr=0,data=new Uint8Array(0),retries=3){ const pkt=buildPacket(cmd,len,addr,data);
+    for(let t=0;t<retries;t++){ if(ui.hexlog) log("TX "+hex(pkt),"tx");
+      const resp=new Promise((resolve,reject)=>{ this.pending={cmd,resolve}; setTimeout(()=>{ if(this.pending&&this.pending.resolve===resolve){ this.pending=null; reject(new Error("timeout")); } },600); });
+      await this.dev.sendReport(0,pkt); try{ return await resp; }catch(e){ if(t===retries-1) throw new Error(`sem ACK para 0x${cmd.toString(16)}`); } } }
+  async readBlock(cmd,addr,len){ const out=new Uint8Array(len); for(let off=0;off<len;off+=CHUNK){ const n=Math.min(CHUNK,len-off); const r=await this.send(cmd,n,addr+off); if(r[4]!==n||(r[6]<<8|r[5])!==addr+off) throw new Error("resposta de leitura não confere"); out.set(r.subarray(8,8+n),off);} return out; }
+  async writeBlock(cmd,addr,data){ for(let off=0;off<data.length;off+=CHUNK){ const c=data.subarray(off,Math.min(off+CHUNK,data.length)); await this.send(cmd,c.length,addr+off,c);} }
+  async info(){ const r=await this.send(CMD.STATUS,16,0); const d=r.subarray(8,24); return {vid:d[1]<<8|d[0],pid:d[3]<<8|d[2],fw:d[5]<<8|d[4],raw:hex(d)}; }
+  readCfg(p){ return this.readBlock(CMD.READ_CFG,p*64,32); }
+  async writeCfg(p,c){ await this.send(CMD.BEGIN); await this.writeBlock(CMD.WRITE_CFG,p*64,c); await sleep(400); await this.send(CMD.END); }
+  async readPerf(p){ const raw=await this.readBlock(CMD.READ_PERF,p*STRIDE,NUM_KEYS*8); return Array.from({length:NUM_KEYS},(_,i)=>KeyPerf.from(raw.subarray(i*8,i*8+8))); }
+  async writePerf(p,recs){ const raw=new Uint8Array(NUM_KEYS*8); recs.forEach((r,i)=>raw.set(r.bytes(),i*8)); await this.send(CMD.BEGIN); await this.writeBlock(CMD.WRITE_PERF,p*STRIDE,raw); await this.send(CMD.END); }
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* ===================== layout K729RGB-M 87 teclas ABNT2 ===================== */
+const LAYOUT=[
+ ["Esc",0,0,1,0x29,"Escape"],["F1",0,1.5,1,0x3A,"F1"],["F2",0,2.5,1,0x3B,"F2"],["F3",0,3.5,1,0x3C,"F3"],["F4",0,4.5,1,0x3D,"F4"],["F5",0,6,1,0x3E,"F5"],["F6",0,7,1,0x3F,"F6"],["F7",0,8,1,0x40,"F7"],["F8",0,9,1,0x41,"F8"],["F9",0,10.5,1,0x42,"F9"],["F10",0,11.5,1,0x43,"F10"],["F11",0,12.5,1,0x44,"F11"],["F12",0,13.5,1,0x45,"F12"],["Print",0,15.2,1,0x46,"PrintScreen"],["Scrl",0,16.2,1,0x47,"ScrollLock"],["Pause",0,17.2,1,0x48,"Pause"],
+ ["'\"",1.3,0,1,0x35,"Backquote"],["1",1.3,1,1,0x1E,"Digit1"],["2",1.3,2,1,0x1F,"Digit2"],["3",1.3,3,1,0x20,"Digit3"],["4",1.3,4,1,0x21,"Digit4"],["5",1.3,5,1,0x22,"Digit5"],["6",1.3,6,1,0x23,"Digit6"],["7",1.3,7,1,0x24,"Digit7"],["8",1.3,8,1,0x25,"Digit8"],["9",1.3,9,1,0x26,"Digit9"],["0",1.3,10,1,0x27,"Digit0"],["-",1.3,11,1,0x2D,"Minus"],["=",1.3,12,1,0x2E,"Equal"],["Bksp",1.3,13,2,0x2A,"Backspace"],["Ins",1.3,15.2,1,0x49,"Insert"],["Home",1.3,16.2,1,0x4A,"Home"],["PgUp",1.3,17.2,1,0x4B,"PageUp"],
+ ["Tab",2.3,0,1.5,0x2B,"Tab"],["Q",2.3,1.5,1,0x14,"KeyQ"],["W",2.3,2.5,1,0x1A,"KeyW"],["E",2.3,3.5,1,0x08,"KeyE"],["R",2.3,4.5,1,0x15,"KeyR"],["T",2.3,5.5,1,0x17,"KeyT"],["Y",2.3,6.5,1,0x1C,"KeyY"],["U",2.3,7.5,1,0x18,"KeyU"],["I",2.3,8.5,1,0x0C,"KeyI"],["O",2.3,9.5,1,0x12,"KeyO"],["P",2.3,10.5,1,0x13,"KeyP"],["´`",2.3,11.5,1,0x2F,"BracketLeft"],["[{",2.3,12.5,1,0x30,"BracketRight"],["Enter",2.3,13.5,1.5,0x28,"Enter"],["Del",2.3,15.2,1,0x4C,"Delete"],["End",2.3,16.2,1,0x4D,"End"],["PgDn",2.3,17.2,1,0x4E,"PageDown"],
+ ["Caps",3.3,0,1.75,0x39,"CapsLock"],["A",3.3,1.75,1,0x04,"KeyA"],["S",3.3,2.75,1,0x16,"KeyS"],["D",3.3,3.75,1,0x07,"KeyD"],["F",3.3,4.75,1,0x09,"KeyF"],["G",3.3,5.75,1,0x0A,"KeyG"],["H",3.3,6.75,1,0x0B,"KeyH"],["J",3.3,7.75,1,0x0D,"KeyJ"],["K",3.3,8.75,1,0x0E,"KeyK"],["L",3.3,9.75,1,0x0F,"KeyL"],["Ç",3.3,10.75,1,0x33,"Semicolon"],["~^",3.3,11.75,1,0x34,"Quote"],["]}",3.3,12.75,1,0x31,"Backslash"],
+ ["Shift",4.3,0,1.25,0xE1,"ShiftLeft"],["\\|",4.3,1.25,1,0x64,"IntlBackslash"],["Z",4.3,2.25,1,0x1D,"KeyZ"],["X",4.3,3.25,1,0x1B,"KeyX"],["C",4.3,4.25,1,0x06,"KeyC"],["V",4.3,5.25,1,0x19,"KeyV"],["B",4.3,6.25,1,0x05,"KeyB"],["N",4.3,7.25,1,0x11,"KeyN"],["M",4.3,8.25,1,0x10,"KeyM"],[",<",4.3,9.25,1,0x36,"Comma"],[".>",4.3,10.25,1,0x37,"Period"],[";:",4.3,11.25,1,0x38,"Slash"],["/?",4.3,12.25,1,0x87,"IntlRo"],["RShift",4.3,13.25,1.75,0xE5,"ShiftRight"],["↑",4.3,16.2,1,0x52,"ArrowUp"],
+ ["Ctrl",5.3,0,1.25,0xE0,"ControlLeft"],["Win",5.3,1.25,1.25,0xE3,"MetaLeft"],["Alt",5.3,2.5,1.25,0xE2,"AltLeft"],["Space",5.3,3.75,6.25,0x2C,"Space"],["RAlt",5.3,10,1,0xE6,"AltRight"],["Fn",5.3,11,1,0x1FF,null],["App",5.3,12,1,0x65,"ContextMenu"],["RCtrl",5.3,13,1,0xE4,"ControlRight"],["←",5.3,15.2,1,0x50,"ArrowLeft"],["↓",5.3,16.2,1,0x51,"ArrowDown"],["→",5.3,17.2,1,0x4F,"ArrowRight"],
+];
+const DEFAULT_MAP={"Shift":48,"Z":49,"X":50,"C":51,"V":52,"B":53,"N":54,"M":55,",<":56,".>":57,";:":58,"/?":59,"RShift":60};
+const KEYMAP_LS="redragon_keymap_v1";
+
+/* ===================== estado ===================== */
+const ui={hexlog:false}; const MODE_SHORT={0:"fixo",1:"RT",2:"RTc"};
+const S={kb:null,profile:0,recs:Array.from({length:NUM_KEYS},()=>new KeyPerf({flags:0,sw:0,mode:0,act:1,rtp:1,rtr:1})),cfg:new Uint8Array(32),
+  keys:LAYOUT.map(k=>({label:k[0],row:k[1],col:k[2],w:k[3],usage:k[4],code:k[5],idx:-1,els:[]})),sel:new Set(),dirty:new Set(),cfgDirty:false,
+  panel:{mode:1,act:100,rtp:20,rtr:20,dzt:0,dzb:0,sw:1},live:{key:null,units:0,count:0,hist:[]}};
+const $=id=>document.getElementById(id);
+const byUsage={},byCode={};
+function log(m,c="inf"){ const el=$("log"); el.insertAdjacentHTML("beforeend",`<div class="${c}">${new Date().toLocaleTimeString()} ${m}</div>`); while(el.childElementCount>500) el.firstChild.remove(); el.scrollTop=el.scrollHeight; }
+function toast(m){ const t=$("toast"); t.textContent=m; t.style.display="block"; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display="none",2600); }
+function loadMap(){ let m={}; try{ m=JSON.parse(localStorage.getItem(KEYMAP_LS)||"{}"); }catch(e){} S.keys.forEach(k=>{ k.idx=(k.label in m)?m[k.label]:(k.label in DEFAULT_MAP?DEFAULT_MAP[k.label]:-1); }); }
+function saveMap(){ const m={}; S.keys.forEach(k=>m[k.label]=k.idx); try{ localStorage.setItem(KEYMAP_LS,JSON.stringify(m)); }catch(e){} }
+
+/* ===================== teclados (3 instâncias: edição, teste, mapa) ===================== */
+function buildKeyboard(container,mode){
+  const kb=document.createElement("div"); kb.id=container==="kbwrap"?"kb":""; kb.className=""; kb.style.cssText=$("kb")?"":""; kb.setAttribute("data-mode",mode);
+  kb.style.position="relative"; kb.style.width="min(100%,1020px)"; kb.style.aspectRatio="18.3/6.45"; kb.style.background="var(--panel)"; kb.style.borderRadius="6px"; kb.style.boxShadow="inset 0 0 0 1px #46556a";
+  const inner=document.createElement("div"); inner.style.cssText="position:absolute;inset:12px 12px 12px 12px"; kb.appendChild(inner);
+  const U=100/18.3;
+  S.keys.forEach(k=>{ const el=document.createElement("div"); el.className="key"; el.style.left=(k.col*U)+"%"; el.style.top=(k.row/6.45*100)+"%"; el.style.width=(k.w*U-0.4)+"%"; el.style.height=(100/6.45-1.2)+"%";
+    el.innerHTML=`<div class="fill"></div><div class="actline"></div><div class="lab">${k.label}</div><span class="sub"></span><span class="dirtydot"></span>`;
+    if(mode==="edit") el.onclick=e=>{ if(k.idx<0) return toast("tecla sem índice — use Mapa de teclas"); if(S.recs[k.idx].empty()){ S.recs[k.idx]=new KeyPerf(); S.dirty.add(k.idx); } if(e.shiftKey){ S.sel.has(k.idx)?S.sel.delete(k.idx):S.sel.add(k.idx);} else { S.sel=new Set([k.idx]); loadPanel(k.idx);} refresh(); };
+    if(mode==="light") el.onclick=e=>paintKey(k);
+    if(mode==="cal") el.onclick=e=>{ if(!k.usage) return; if(e.shiftKey){ S.cal.sel.has(k)?S.cal.sel.delete(k):S.cal.sel.add(k);} else S.cal.sel=new Set([k]); calRefresh(); };
+    if(mode==="map") el.onclick=e=>{ if(e.shiftKey){ const v=prompt(`Índice da tecla ${k.label} (0–127, -1 = desconhecido):`,k.idx); if(v!==null&&!isNaN(+v)){ k.idx=+v; saveMap(); refresh(); } } else singleMap(k); };
+    k.els.push({el,mode}); inner.appendChild(el); if(k.usage) byUsage[k.usage]=k; if(k.code) byCode[k.code]=k; });
+  if(mode==="light"){ // laterais e barra acima das setas
+    const mk=(id,css,txt)=>{ const z=document.createElement("div"); z.className="zone"; z.dataset.z=id; z.style.cssText="position:absolute;border-radius:6px;background:#1b2330;border:1px solid #46556a;display:grid;place-items:center;font-size:9px;color:#8a95a8;cursor:pointer;"+css; z.textContent=txt; z.onclick=()=>zoneClick(id); kb.appendChild(z); };
+    mk("ZL","left:2px;top:12px;bottom:12px;width:6px;","" ); mk("ZR","right:2px;top:12px;bottom:12px;width:6px;",""); mk("ZBAR",`left:${(15.2*U)}%;top:${(3.5/6.45*100)}%;width:${(3*U-0.4)}%;height:${(100/6.45-1.2)*0.5}%;`,"barra");
+    kb.style.padding="0 10px"; }
+  const wrap=$(container); wrap.innerHTML=""; wrap.appendChild(kb);
+}
+function refresh(){
+  S.keys.forEach(k=>{ const r=k.idx>=0?S.recs[k.idx]:null; const ok=r&&!r.empty();
+    k.els.forEach(({el,mode})=>{ const sub=el.querySelector(".sub");
+      if(mode==="edit"){ el.classList.toggle("unmapped",k.idx<0); el.classList.toggle("sel",S.sel.has(k.idx)); el.classList.toggle("dirty",S.dirty.has(k.idx)); el.title=k.idx>=0?`índice #${k.idx}`:"sem índice";
+        sub.className="sub"+(ok?"":" bad"); sub.textContent=ok?`${mm(r.act)} ${["","RT","RTc"][r.mode]||""}`:(k.idx<0?"sem índice":"#"+k.idx+" vazia"); el.querySelector(".actline").style.top=ok?(r.act/TRAVEL*100)+"%":"-5px"; }
+      if(mode==="test"){ sub.textContent=""; el.querySelector(".actline").style.top=ok?(r.act/TRAVEL*100)+"%":"-5px"; }
+      if(mode==="map"){ sub.className="sub"+(k.idx<0?" bad":""); sub.textContent=k.idx<0?"?":"#"+k.idx; el.classList.toggle("sel",false); }
+      if(mode==="cal"){ sub.textContent=""; }
+    }); });
+  const n=S.sel.size; $("selInfo").textContent=n?`${n} tecla(s) selecionada(s)`:"clique numa tecla · Shift+clique para várias";
+  const dirty=S.dirty.size>0||S.cfgDirty; $("save").classList.toggle("dirty",dirty); $("saveTxt").textContent=dirty?"Salvar ("+(S.dirty.size+(S.cfgDirty?1:0))+")":"Salvar";
+  $("mapBadge").style.display=S.keys.some(k=>k.idx<0&&k.usage)?"inline":"none";
+}
+
+/* ===================== painel analógico ===================== */
+const P=S.panel;
+function loadPanel(idx){ const r=S.recs[idx]; Object.assign(P,{mode:r.mode,act:r.act,rtp:r.rtp,rtr:r.rtr,dzt:r.dzt,dzb:r.dzb,sw:r.sw}); drawPanel(); }
+function drawPanel(){
+  $("fAct").value=mm(P.act); $("fDzt").value=mm(P.dzt); $("fDzb").value=mm(P.dzb); $("fRtp").value=mm(P.rtp); $("fRtr").value=mm(P.rtr); $("fSw").value=P.sw;
+  $("hTrg").style.top=(P.act/TRAVEL*100)+"%"; $("trgFill").style.height=(P.act/TRAVEL*100)+"%";
+  $("hRtp").style.top=(P.rtp/TRAVEL*100)+"%"; $("hRtr").style.top=(Math.min(TRAVEL,P.rtr)/TRAVEL*100)+"%";
+  $("tgRT").classList.toggle("on",P.mode>=1); $("tgCont").classList.toggle("on",P.mode===2); $("depthMark").style.top=(P.act/TRAVEL*100)+"%";
+  $("rtBar").style.opacity=P.mode?1:.35;
+}
+function readFields(){ P.act=clamp(Math.round(+$("fAct").value*100),1,TRAVEL); P.dzt=clamp(Math.round(+$("fDzt").value*100),0,31); P.dzb=clamp(Math.round(+$("fDzb").value*100),0,31);
+  P.rtp=clamp(Math.round(+$("fRtp").value*100),1,TRAVEL); P.rtr=clamp(Math.round(+$("fRtr").value*100),1,TRAVEL); P.sw=clamp(Math.round(+$("fSw").value),0,31); drawPanel(); autoApply(); }
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,isNaN(v)?a:v));
+function autoApply(){ if(!S.sel.size) return; pushUndo(`${S.sel.size} tecla(s): ${MODE_SHORT[P.mode]} ${mm(P.act)}mm RT ${mm(P.rtp)}/${mm(P.rtr)}`); S.sel.forEach(i=>{ Object.assign(S.recs[i],{mode:P.mode,act:P.act,rtp:P.rtp,rtr:P.rtr,dzt:P.dzt,dzb:P.dzb,sw:P.sw}); S.dirty.add(i); }); refresh(); }
+function applyTo(all){ const t=all?S.keys.filter(k=>k.idx>=0&&!S.recs[k.idx].empty()).map(k=>k.idx):[...S.sel]; if(!t.length) return toast("selecione teclas primeiro");
+  pushUndo(`${all?"todas":t.length+" tecla(s)"}: ${MODE_SHORT[P.mode]} ${mm(P.act)}mm`); t.forEach(i=>{ Object.assign(S.recs[i],{mode:P.mode,act:P.act,rtp:P.rtp,rtr:P.rtr,dzt:P.dzt,dzb:P.dzb,sw:P.sw}); S.dirty.add(i); }); refresh(); toast(`${t.length} tecla(s) — clique em Salvar para gravar`); }
+// handles verticais arrastáveis
+function dragHandle(h,bar,get,set){ h.addEventListener("pointerdown",e=>{ e.preventDefault(); h.setPointerCapture(e.pointerId); const r=bar.getBoundingClientRect();
+  const mv=ev=>{ const p=clamp((ev.clientY-r.top)/r.height,0,1); set(Math.round(p*TRAVEL)); drawPanel(); }; const up=ev=>{ h.removeEventListener("pointermove",mv); h.removeEventListener("pointerup",up); autoApply(); };
+  h.addEventListener("pointermove",mv); h.addEventListener("pointerup",up); }); }
+dragHandle($("hTrg"),$("trgBar"),()=>P.act,v=>P.act=clamp(v,1,TRAVEL));
+dragHandle($("hRtp"),$("rtBar"),()=>P.rtp,v=>P.rtp=clamp(v,1,TRAVEL));
+dragHandle($("hRtr"),$("rtBar"),()=>P.rtr,v=>P.rtr=clamp(v,1,TRAVEL));
+$("tgRT").onclick=()=>{ P.mode=P.mode?0:1; drawPanel(); autoApply(); };
+$("tgCont").onclick=()=>{ P.mode=P.mode===2?1:2; drawPanel(); autoApply(); };
+$("tgBottom").onclick=()=>{ pushUndo("bottom RT"); S.cfg[7]^=2; $("tgBottom").classList.toggle("on",!!(S.cfg[7]&2)); S.cfgDirty=true; refresh(); };
+["fAct","fDzt","fDzb","fRtp","fRtr","fSw"].forEach(id=>{ $(id).onchange=readFields; });
+
+/* ===================== live (report 0xA0) + gráfico ===================== */
+/* ---- undo / redo (Ctrl+Z / Ctrl+Y) ---- */
+const UNDO=[],REDO=[];
+function snapshot(){ return {recs:S.recs.map(r=>r.clone()),dirty:new Set(S.dirty),cfg:Uint8Array.from(S.cfg),cfgDirty:S.cfgDirty,rgb:Uint8Array.from(S.rgb||new Uint8Array(NUM_KEYS*3))}; }
+function pushUndo(label){ UNDO.push({snap:snapshot(),label:label||"alteração"}); if(UNDO.length>100) UNDO.shift(); REDO.length=0; renderHistory(); }
+function restoreSnap(sn){ S.recs=sn.recs.map(r=>r.clone()); S.dirty=new Set(sn.dirty); S.cfg=Uint8Array.from(sn.cfg); S.cfgDirty=sn.cfgDirty; S.rgb=Uint8Array.from(sn.rgb); cfgToUi(); refresh(); if(typeof paintRefresh==="function") paintRefresh(); if(S.sel.size) loadPanel([...S.sel][0]); }
+function undo(){ if(!UNDO.length) return toast("nada para desfazer"); const e=UNDO.pop(); REDO.push({snap:snapshot(),label:e.label}); restoreSnap(e.snap); renderHistory(); toast("desfeito: "+e.label); }
+function redo(){ if(!REDO.length) return; const e=REDO.pop(); UNDO.push({snap:snapshot(),label:e.label}); restoreSnap(e.snap); renderHistory(); toast("refeito: "+e.label); }
+function renderHistory(){ const el=$("history"); if(!el) return; const past=UNDO.map((e,i)=>`<div class="h past" data-u="${i}">${e.label}</div>`).join(""); const fut=[...REDO].reverse().map((e,i)=>`<div class="h fut" data-r="${i}">${e.label}</div>`).join("");
+  el.innerHTML=`<div class="hint" style="text-align:left;margin:0 0 6px">Histórico · Ctrl+Z / Ctrl+Y</div>${past||'<div class="h none">(nada ainda)</div>'}<div class="h now">● estado atual</div>${fut}`;
+  el.querySelectorAll(".past").forEach(d=>d.onclick=()=>{ const n=UNDO.length-(+d.dataset.u); for(let i=0;i<n;i++) undo(); }); el.querySelectorAll(".fut").forEach(d=>d.onclick=()=>{ const n=(+d.dataset.r)+1; for(let i=0;i<n;i++) redo(); }); }
+window.addEventListener("keydown",e=>{ if(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA") return; if(e.ctrlKey&&!e.shiftKey&&e.code==="KeyZ"){ e.preventDefault(); undo(); } else if(e.ctrlKey&&(e.code==="KeyY"||(e.shiftKey&&e.code==="KeyZ"))){ e.preventDefault(); redo(); } });
+const LK={};
+function liveUsage(d){ if(d[1]!==0x10) return 0x1FF; /* tipo 0xF0 = tecla especial (Fn) */ let u=d[3]; if(!u&&d[2]){ for(let b=0;b<8;b++) if(d[2]&(1<<b)){ u=0xE0+b; break; } } if(!u) u=0x1FF; return u; } // calibração por tecla aprendida dos reports: repouso (mín) e fundo
+function liveApply(k,pct,units){ const r=k.idx>=0?S.recs[k.idx]:null;
+  k.els.forEach(({el})=>{ el.querySelector(".fill").style.height=(pct*100)+"%"; });
+  if(S.live.key===k||pct>0){ S.live.key=k; $("depthFill").style.height=(pct*100)+"%"; $("depthTxt").textContent=mm3(units)+"mm"; $("depthKey").value=k.label; }
+  S.live.hist.push({t:performance.now(),u:units,act:r?r.act:0}); if(S.live.hist.length>2000) S.live.hist.shift(); }
+function onLive(d){
+  // formato real (K729RGB-M fw 1.07): [1]=0x10 [2]=máscara modif. [3]=código HID [4..5]=valor A [6..7]=posição (repouso≈134, fundo=[14..15]) [9]=direção 01/ff [16..17]=ADC
+  const usage=liveUsage(d);
+  const pos=(d[6]<<8)|d[7], stroke=((d[14]<<8)|d[15])||351, rawA=(d[4]<<8)|d[5], adc=(d[16]<<8)|d[17];
+  S.live.count++; $("liveStat").textContent=`Live ✓ ${S.live.count}`; const k=byUsage[usage]; if(!k) return;
+  const lk=LK[usage]||(LK[usage]={rest:Math.min(pos,134),restA:rawA,adcRest:adc}); lk.rest=Math.min(lk.rest,pos); lk.restA=Math.min(lk.restA,rawA); lk.adcRest=Math.max(lk.adcRest,adc);
+  Object.assign(lk,{pos,rawA,adc,stroke,t:performance.now()});
+  let pct=clamp((pos-lk.rest)/Math.max(1,stroke-lk.rest),0,1); if(pos-lk.rest<6) pct=0; const units=Math.round(pct*TRAVEL);
+  liveApply(k,pct,units);
+  clearTimeout(lk.tm); if(pct<0.2){ lk.tm=setTimeout(()=>{ liveApply(k,0,0); k.els.forEach(({el})=>el.classList.remove("pressed")); },250); } // perto do repouso e sem novos reports = soltou
+  if(S.cal.on&&!S.cal.done.has(usage)&&pos>=stroke-8){ S.cal.done.add(usage); calRefresh(); const el=$("calLog"); el.insertAdjacentHTML("beforeend",`<div>${new Date().toLocaleTimeString()}  ✓ ${k.label.padEnd(8)} fundo=${mm3(stroke)} mm  repouso=${lk.rest}  adc=${adc}</div>`); el.scrollTop=el.scrollHeight; }
+}
+window.addEventListener("keydown",e=>{ if(S.guiding){ e.preventDefault(); } },true);
+window.addEventListener("keyup",e=>{ const k=byCode[e.code]; if(k) k.els.forEach(({el})=>el.classList.remove("pressed")); });
+window.addEventListener("blur",()=>document.querySelectorAll(".key.pressed").forEach(el=>el.classList.remove("pressed")));
+window.addEventListener("keydown",e=>{ const k=byCode[e.code]; if(!k) return; if(!e.repeat&&!S.guiding&&k.idx>=0){ const lk=LK[k.usage], r=S.recs[k.idx]; if(lk&&r&&!r.empty()&&performance.now()-lk.t<80){ calAdd(r.act,clamp((lk.pos-lk.rest)/Math.max(1,lk.stroke-lk.rest),0,1)); } } if(!e.repeat) ripples.push({x:(k.col+k.w/2)/18.3,y:k.row/6.45,t:performance.now()}); k.els.forEach(({el})=>el.classList.add("pressed")); if(document.querySelector("#page-test.on")) e.preventDefault(); if(e.repeat) return; const lk=LK[k.usage]; const r=k.idx>=0?S.recs[k.idx]:null;
+  if(lk) log(`DISPARO ${k.label}: pos=${lk.pos} (repouso ${lk.rest}, fundo ${lk.stroke}) A=${lk.rawA} (rep ${lk.restA}) adc=${lk.adc} (rep ${lk.adcRest}) · atuação configurada ${r?mm(r.act):"?"} mm`,"inf"); });
+const gc=$("graph").getContext("2d"); let graphOn=true;
+function drawGraph(){ requestAnimationFrame(drawGraph); if(!graphOn) return; const c=$("graph"); const W=c.width=c.clientWidth*devicePixelRatio, H=c.height=c.clientHeight*devicePixelRatio; gc.clearRect(0,0,W,H);
+  const now=performance.now(), span=4000; gc.strokeStyle="#2a2e36"; gc.lineWidth=1; for(let i=1;i<4;i++){ gc.beginPath(); gc.moveTo(0,H*i/4); gc.lineTo(W,H*i/4); gc.stroke(); }
+  const h=S.live.hist; if(!h.length) return; const last=h[h.length-1];
+  if(last.act){ gc.strokeStyle="#cfe5fd88"; gc.setLineDash([4,4]); gc.beginPath(); gc.moveTo(0,last.act/TRAVEL*H); gc.lineTo(W,last.act/TRAVEL*H); gc.stroke(); gc.setLineDash([]); }
+  gc.strokeStyle="#9ccffc"; gc.lineWidth=2*devicePixelRatio; gc.beginPath(); let first=true;
+  for(const p of h){ const x=W-(now-p.t)/span*W; if(x<0) continue; const y=p.u/TRAVEL*H; first?gc.moveTo(x,y):gc.lineTo(x,y); first=false; } gc.lineTo(W,last.u/TRAVEL*H); gc.stroke();
+  gc.fillStyle="#86898e"; gc.font=`${11*devicePixelRatio}px Source Sans 3`; gc.fillText("0 mm",70*devicePixelRatio,14*devicePixelRatio); gc.fillText("3.40 mm",6*devicePixelRatio,H-6*devicePixelRatio); }
+drawGraph(); $("graphtog").onclick=()=>{ graphOn=!graphOn; $("graphtog").classList.toggle("on",graphOn); if(!graphOn) gc.clearRect(0,0,9999,9999); };
+
+/* ===================== dispositivo ===================== */
+async function connect(){
+  if(!navigator.hid) return alert("Este navegador não tem WebHID. Use Chrome ou Edge.");
+  const devs=await navigator.hid.requestDevice({filters:[{vendorId:VID}]}); if(!devs.length) return;
+  const all=(await navigator.hid.getDevices()).filter(d=>d.vendorId===VID);
+  if(!await connectTo([...new Set([...devs,...all])])) alert("Nenhuma interface respondeu. Feche o Redragon Driver e tente de novo.");
+}
+async function connectTo(list){
+  const cands=list.filter(d=>d.collections.some(c=>c.outputReports.length));
+  for(const d of cands){ try{ if(!d.opened) await d.open(); const kb=new Keyboard(d); const info=await kb.info(); S.kb=kb; kb.onLive=onLive;
+      $("devName").textContent=d.productName; $("devSub").textContent=`PID ${d.productId.toString(16).toUpperCase()} · fw ${info.fw.toString(16)}`; $("fwTxt").textContent=info.fw.toString(16)+" (status "+info.raw+")";
+      log("conectado em "+d.productName); await readAll(); showPage("analog"); return true; }
+    catch(e){ log("interface ignorada: "+e.message); try{ await d.close(); }catch(_){} } }
+  return false;
+}
+async function autoConnect(){ if(!navigator.hid) return; const all=(await navigator.hid.getDevices()).filter(d=>d.vendorId===VID); if(all.length){ log("reconectando ao teclado já autorizado…"); await connectTo(all); } }
+async function readAll(){ if(!S.kb) return toast("conecte o teclado"); try{ UNDO.length=0; REDO.length=0; S.recs=await S.kb.readPerf(S.profile); S.cfg=await S.kb.readCfg(S.profile); S.dirty.clear(); S.cfgDirty=false; cfgToUi(); refresh();
+  try{ S.rgb=await S.kb.readBlock(0x0A,S.profile*0x200,NUM_KEYS*3); paintRefresh(); }catch(e){}
+  log(`perfil ${S.profile}: ${S.recs.filter(r=>!r.empty()).length} registros lidos`); if(S.sel.size) loadPanel([...S.sel][0]); }catch(e){ log("erro: "+e.message,"err"); alert(e.message);} }
+async function saveAll(){ if(!S.kb) return toast("conecte o teclado"); if(!S.dirty.size&&!S.cfgDirty) return toast("nada para salvar");
+  try{ if(S.dirty.size){ await S.kb.writePerf(S.profile,S.recs); } if(S.cfgDirty){ cfgFromUi(); await S.kb.writeCfg(S.profile,S.cfg); } S.dirty.clear(); S.cfgDirty=false; refresh(); log("gravado no perfil "+S.profile); toast("Salvo no teclado ✓"); }
+  catch(e){ log("erro: "+e.message,"err"); alert(e.message);} }
+function setProfile(p){ S.profile=p; document.querySelectorAll(".tabs .tab").forEach(t=>t.classList.toggle("on",+t.dataset.p===p)); S.sel.clear(); readAll(); }
+function cfgToUi(){ lightToUi(); const c=S.cfg; $("oRate").value=c[4]&0xf; $("oTick").value=c[4]>>4; $("oDeb").value=c[7]>>5; $("oTachyon").classList.toggle("on",!!(c[7]&1)); $("oActCheck").classList.toggle("on",!!(c[7]&8)); $("oDz").classList.toggle("on",!!c[5]); $("tgBottom").classList.toggle("on",!!(c[7]&2)); $("cfgHex").textContent=hex(c); }
+function cfgFromUi(){ const c=S.cfg; c[4]=(+$("oRate").value&0xf)|((+$("oTick").value&0xf)<<4); c[5]=$("oDz").classList.contains("on")?1:0;
+  c[7]=($("oTachyon").classList.contains("on")?1:0)|($("tgBottom").classList.contains("on")?2:0)|4|($("oActCheck").classList.contains("on")?8:0)|((+$("oDeb").value&7)<<5); $("cfgHex").textContent=hex(c); }
+["oRate","oTick","oDeb"].forEach(id=>$(id).onchange=()=>{ pushUndo("opção "+id.slice(1)); S.cfgDirty=true; cfgFromUi(); refresh(); });
+["oTachyon","oActCheck","oDz"].forEach(id=>$(id).onclick=()=>{ pushUndo("opção "+id.slice(1)); $(id).classList.toggle("on"); S.cfgDirty=true; cfgFromUi(); refresh(); });
+function backup(){ const data={profile:S.profile,perf_raw:hex(Uint8Array.from(S.recs.flatMap(r=>[...r.bytes()]))).replace(/ /g,""),cfg_raw:hex(S.cfg).replace(/ /g,""),keymap:Object.fromEntries(S.keys.map(k=>[k.label,k.idx]))};
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,1)],{type:"application/json"})); a.download=`redragon_perfil${S.profile}_${new Date().toISOString().slice(0,19).replace(/[:T]/g,"-")}.json`; a.click(); toast("backup baixado"); }
+function restore(file){ const fr=new FileReader(); fr.onload=()=>{ try{ const d=JSON.parse(fr.result); const raw=Uint8Array.from(d.perf_raw.match(/../g).map(h=>parseInt(h,16)));
+  S.recs=Array.from({length:NUM_KEYS},(_,i)=>KeyPerf.from(raw.subarray(i*8,i*8+8))); if(d.cfg_raw){ S.cfg=Uint8Array.from(d.cfg_raw.match(/../g).map(h=>parseInt(h,16))); cfgToUi(); S.cfgDirty=true; }
+  if(d.keymap){ S.keys.forEach(k=>{ if(k.label in d.keymap) k.idx=d.keymap[k.label]; }); saveMap(); } S.dirty=new Set(S.keys.filter(k=>k.idx>=0).map(k=>k.idx)); refresh(); showPage("analog"); toast("backup carregado — clique em Salvar para gravar"); }catch(e){ alert("arquivo inválido: "+e.message);} }; fr.readAsText(file); }
+
+/* ===================== mapeamento automático ===================== */
+async function autoMap(){
+  if(!S.kb) return toast("conecte o teclado");
+  if(!confirm("Vai gravar atuações de teste no perfil atual em 7 rodadas e restaurar no fim. Faça um backup antes. Continuar?")) return;
+  const original=S.recs.map(r=>r.clone()); const used=original.map((r,i)=>r.empty()?-1:i).filter(i=>i>=0); const hits=Array.from({length:7},()=>new Set()); let round=0;
+  const box=$("modalBox"); $("modal").classList.add("on");
+  const render=()=>{ box.innerHTML=`<h3 style="margin:0 0 8px">Mapeamento automático — rodada ${round+1} de 7</h3><p class="hint" style="text-align:left">Clique na caixa e pressione <b>todas as teclas</b> uma vez, com toque normal (sem afundar até o fim). Em cada rodada metade das teclas fica em 3,40 mm e não responde — é esperado.</p><textarea id="mapBox" placeholder="clique aqui e digite..."></textarea><div class="bottombar" style="justify-content:flex-start"><button id="mapNext" class="blue">Próxima rodada</button><button id="mapCancel">Cancelar</button><span id="mapCount" class="hint"></span></div>`;
+    const ta=$("mapBox"); ta.focus(); ta.onkeydown=e=>{ e.preventDefault(); const k=byCode[e.code]; if(k) hits[round].add(k.label); $("mapCount").textContent=`${hits[round].size} teclas registradas`; };
+    $("mapNext").onclick=next; $("mapCancel").onclick=async()=>{ await S.kb.writePerf(S.profile,original); $("modal").classList.remove("on"); }; };
+  const program=async r=>{ const recs=original.map(o=>o.clone()); used.forEach(i=>{ recs[i].mode=0; recs[i].act=((i>>r)&1)?100:340; recs[i].dzt=0; recs[i].dzb=0; }); await S.kb.writePerf(S.profile,recs); };
+  const next=async()=>{ if(round<6){ round++; await program(round); render(); } else { await S.kb.writePerf(S.profile,original); const code={}; hits.forEach((s,r)=>s.forEach(l=>code[l]=(code[l]||0)|(1<<r)));
+    let n=0; S.keys.forEach(k=>{ if(k.label in code){ k.idx=code[k.label]; n++; } }); saveMap(); refresh(); log("keymap: "+JSON.stringify(code));
+    box.innerHTML=`<h3>Concluído</h3><p>${n} teclas mapeadas. Confira os números no mapa; repita se alguma parecer errada.</p><div class="bottombar"><button id="mapClose" class="blue">Fechar</button></div>`; $("mapClose").onclick=()=>$("modal").classList.remove("on"); } };
+  await program(0); render();
+}
+const CAL={s:[]}; try{ CAL.s=JSON.parse(localStorage.getItem("redragon_cal_v1")||"[]"); }catch(e){}
+function calAdd(act,pct){ CAL.s.push([pct,act]); if(CAL.s.length>60) CAL.s.shift(); try{ localStorage.setItem("redragon_cal_v1",JSON.stringify(CAL.s)); }catch(e){} }
+function calFit(){ const n=CAL.s.length; if(n<3) return null; let sx=0,sy=0,sxx=0,sxy=0; CAL.s.forEach(([x,y])=>{ sx+=x; sy+=y; sxx+=x*x; sxy+=x*y; }); const d=n*sxx-sx*sx; if(Math.abs(d)<1e-6) return null; const a=(n*sxy-sx*sy)/d, b=(sy-a*sx)/n; let err=0; CAL.s.forEach(([x,y])=>{ err+=Math.pow(a*x+b-y,2); }); const rms=Math.sqrt(err/n); const span=Math.max(...CAL.s.map(p=>p[0]))-Math.min(...CAL.s.map(p=>p[0])); if(span<0.3) return null; return {a,b,rms}; }
+async function singleMap(k){
+  if(!S.kb) return toast("conecte o teclado");
+  const rgbBak=Uint8Array.from(S.rgb), cfgBak=Uint8Array.from(S.cfg); const box=$("modalBox"); $("modal").classList.add("on");
+  try{ if(S.cfg[8]!==CUSTOM_MODE){ S.cfg[8]=CUSTOM_MODE; await S.kb.writeCfg(S.profile,S.cfg); } }catch(e){}
+  let cands=[]; for(let i=0;i<NUM_KEYS;i++) cands.push(i); let round=0;
+  const light=async()=>{ S.rgb.fill(0); cands.forEach(i=>{ if((i>>round)&1){ S.rgb[i*3]=S.rgb[i*3+1]=S.rgb[i*3+2]=255; } }); try{ await sendColors(); }catch(e){} };
+  const finish=async ok=>{ S.rgb=rgbBak; S.cfg=cfgBak; try{ await sendColors(false); if(cfgBak[8]!==CUSTOM_MODE) await S.kb.writeCfg(S.profile,S.cfg); }catch(e){} if(ok){ saveMap(); refresh(); paintRefresh(); log(`mapa: ${k.label} = #${k.idx}`); box.innerHTML=`<h3 style="margin:0 0 8px">${k.label} = índice #${k.idx}</h3><div class="bottombar" style="justify-content:flex-start"><button class="blue" id="smClose">Fechar</button></div>`; $("smClose").onclick=()=>$("modal").classList.remove("on"); } else $("modal").classList.remove("on"); };
+  const answers=[];
+  const answer=async lit=>{ answers.push(lit?1:0); cands=cands.filter(i=>(((i>>round)&1)===1)===lit); round++; log(`mapa ${k.label}: padrão ${round} ${lit?"acesa":"apagada"} → ${cands.length} candidato(s)`);
+    if(cands.length===1){ const other=S.keys.find(x=>x.idx===cands[0]&&x!==k); if(other){ log(`mapa: ${other.label} tinha #${cands[0]}, liberado`); other.idx=-1; } k.idx=cands[0]; return finish(true); }
+    if(cands.length===0||round>=7){ render(`Não consegui isolar (respostas: ${answers.join("")}, ${cands.length} candidatos). Alguma resposta saiu errada — clique em Cancelar e tente de novo.`); return; }
+    await light(); render(); };
+  const render=msg=>{ box.innerHTML=`<h3 style="margin:0 0 8px">Mapear tecla <span style="color:var(--accent)">${k.label}</span> — padrão ${round+1} de 7</h3><p class="hint" style="text-align:left">${msg||"Olhe para a tecla <b>"+k.label+"</b> no teclado físico: ela está acesa (branca) ou apagada? Candidatos: "+cands.length}</p><div class="bottombar" style="justify-content:flex-start"><button class="blue" id="smOn">Acesa</button><button id="smOff">Apagada</button><button id="smCancel">Cancelar</button></div>`; $("smOn").onclick=()=>answer(true); $("smOff").onclick=()=>answer(false); $("smCancel").onclick=()=>finish(false); };
+  await light(); render();
+}
+async function ledGuidedMap(){
+  if(!S.kb) return toast("conecte o teclado");
+  if(!confirm("A página vai acender um LED por vez; você aperta a tecla que acendeu (se nada acender, clique em Pular). Continuar?")) return;
+  const rgbBak=Uint8Array.from(S.rgb), cfgBak=Uint8Array.from(S.cfg); const box=$("modalBox"); $("modal").classList.add("on");
+  try{ if(S.cfg[8]!==CUSTOM_MODE){ S.cfg[8]=CUSTOM_MODE; await S.kb.writeCfg(S.profile,S.cfg); } }catch(e){}
+  const todo=[]; for(let i=0;i<NUM_KEYS;i++) todo.push(i); const zonesNew={};
+  let p=0, found=0, stop=false; const prevLive=S.kb.onLive; S.guiding=true;
+  const light=async()=>{ S.rgb.fill(0); S.rgb[todo[p]*3]=S.rgb[todo[p]*3+1]=S.rgb[todo[p]*3+2]=255; try{ await sendColors(); }catch(e){} };
+  const render=()=>{ box.innerHTML=`<h3 style="margin:0 0 8px">Mapear pelas luzes — LED ${todo[p]} (${p+1}/${todo.length})</h3><p class="hint" style="text-align:left">Aperte a tecla que está acesa em branco. Se acendeu uma lateral ou a barra, clique no botão dela; se nada acendeu, Pular. (F5, Tab etc. bloqueados; Win pode abrir o menu, sem problema.) ${found} mapeadas. <span id="gDbg"></span></p><div class="bottombar" style="justify-content:flex-start"><button data-z="ZL">Lateral esq.</button><button data-z="ZR">Lateral dir.</button><button data-z="ZBAR">Barra</button><button id="gFn">É a tecla Fn</button><button id="gSkip">Nada / pular</button><button id="gDone" class="warn">Terminar</button></div>`; $("gSkip").onclick=next; $("gDone").onclick=finish; $("gFn").onclick=()=>{ const fn=S.keys.find(x=>x.label==="Fn"); const other=S.keys.find(x=>x.idx===todo[p]&&x!==fn); if(other) other.idx=-1; fn.idx=todo[p]; found++; saveMap(); next(); }; box.querySelectorAll("button[data-z]").forEach(b=>b.onclick=()=>{ (zonesNew[b.dataset.z]=zonesNew[b.dataset.z]||[]).push(todo[p]); next(); }); };
+  const next=async()=>{ p++; if(p>=todo.length) return finish(); await light(); litAt=performance.now(); render(); };
+  const finish=async()=>{ stop=true; S.guiding=false; S.kb.onLive=prevLive; Object.keys(zonesNew).forEach(z=>S.led[z]=zonesNew[z]); saveLed(); S.rgb=rgbBak; S.cfg=cfgBak; try{ await sendColors(); await S.kb.writeCfg(S.profile,S.cfg); }catch(e){} saveMap(); refresh(); paintRefresh(); $("modal").classList.remove("on"); toast(`${found} teclas mapeadas`); };
+  let busy=false, litAt=0; const down={};
+  const light2=async()=>{ await light(); litAt=performance.now(); };
+  S.kb.onLive=d=>{ prevLive&&prevLive(d); if(stop) return; const usage=liveUsage(d);
+    const pos=(d[6]<<8)|d[7]; const lk=LK[usage]; const rest=lk?lk.rest:134; const wasDown=!!down[usage]; if(pos-rest<15){ down[usage]=false; return; } if(pos-rest<50) return; if(wasDown) return;
+    if(busy||performance.now()-litAt<150) return; // ainda não pronto: não consome a pressionada
+    const k=byUsage[usage]; if(!k) return; down[usage]=true; if(k.idx===todo[p]) return; const gd=$("gDbg"); if(gd) gd.textContent=`última: ${k.label}`;
+    const other=S.keys.find(x=>x.idx===todo[p]); if(other) other.idx=-1; k.idx=todo[p]; found++; saveMap(); busy=true; setTimeout(async()=>{ await next(); busy=false; },300); };
+  await light(); render();
+}
+$("btnLedGuided").onclick=ledGuidedMap; $("btnClearMap").onclick=()=>{ if(!confirm("Apagar o mapa de teclas inteiro?")) return; S.keys.forEach(k=>k.idx=-1); saveMap(); S.sel.clear(); refresh(); paintRefresh(); toast("mapa limpo"); };
+function editMap(){ const box=$("modalBox"); $("modal").classList.add("on"); box.innerHTML=`<h3 style="margin:0 0 8px">Mapa de teclas (nome ⇥ índice)</h3><textarea id="mapTxt" style="height:280px"></textarea><div class="bottombar" style="justify-content:flex-start"><button id="mapSave" class="blue">Salvar</button><button id="mapCancel2">Cancelar</button></div>`;
+  $("mapTxt").value=S.keys.map(k=>`${k.label}\t${k.idx}`).join("\n");
+  $("mapSave").onclick=()=>{ $("mapTxt").value.split("\n").forEach(l=>{ const [n,v]=l.split("\t"); const k=S.keys.find(x=>x.label===n); if(k&&v!==undefined&&!isNaN(+v)) k.idx=+v; }); saveMap(); refresh(); $("modal").classList.remove("on"); }; $("mapCancel2").onclick=()=>$("modal").classList.remove("on"); }
+function presets(){ const box=$("modalBox"); $("modal").classList.add("on"); const list=[["Padrão 1,0 mm · RT 0,2",1,100,20,20],["Gamer 0,5 mm · RT 0,1",1,50,10,10],["Ultra 0,3 mm · RT 0,05",1,30,5,5],["RT contínuo 0,3",2,30,5,5],["Fixo 1,5 mm",0,150,20,20],["Digitação 2,0 mm",0,200,20,20]];
+  box.innerHTML=`<h3 style="margin:0 0 12px">Presets (aplicam à seleção atual)</h3><div class="bottombar" style="justify-content:flex-start">${list.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join("")}</div><div class="bottombar" style="justify-content:flex-end;margin-top:16px"><button id="pClose">Fechar</button></div>`;
+  box.querySelectorAll("button[data-i]").forEach(b=>b.onclick=()=>{ const p=list[+b.dataset.i]; Object.assign(P,{mode:p[1],act:p[2],rtp:p[3],rtr:p[4]}); drawPanel(); autoApply(); $("modal").classList.remove("on"); if(!S.sel.size) toast("preset carregado no painel — selecione teclas e aplique"); }); $("pClose").onclick=()=>$("modal").classList.remove("on"); }
+
+/* ===================== navegação ===================== */
+function showPage(p){ document.querySelectorAll(".page").forEach(s=>s.classList.toggle("on",s.id==="page-"+p)); document.querySelectorAll("nav .item").forEach(i=>i.classList.toggle("on",i.dataset.page===p)); }
+document.querySelectorAll("nav .item").forEach(i=>i.onclick=()=>showPage(i.dataset.page));
+$("btnBack").onclick=()=>showPage("devices"); $("btnLog").onclick=()=>showPage("log"); $("btnGear").onclick=()=>showPage("options");
+document.querySelectorAll(".tabs .tab").forEach(t=>t.onclick=()=>setProfile(+t.dataset.p));
+$("btnConnect").onclick=connect; $("btnRead").onclick=readAll; $("save").onclick=saveAll;
+$("btnAll").onclick=()=>{ S.sel=new Set(S.keys.filter(k=>k.idx>=0&&!S.recs[k.idx].empty()).map(k=>k.idx)); refresh(); }; $("btnNone").onclick=()=>{ S.sel.clear(); refresh(); };
+$("btnApplySel").onclick=()=>applyTo(false); $("btnApplyAll").onclick=()=>applyTo(true); $("btnPresets").onclick=presets; $("btnBackupQuick").onclick=backup;
+$("btnBackup").onclick=backup; $("btnRestore").onclick=()=>$("fileRestore").click(); $("fileRestore").onchange=e=>{ if(e.target.files[0]) restore(e.target.files[0]); e.target.value=""; };
+$("btnAutoMap").onclick=autoMap; $("btnEditMap").onclick=editMap; $("btnClearLog").onclick=()=>$("log").innerHTML=""; $("chkHex").onchange=e=>ui.hexlog=e.target.checked;
+$("btnFactory").onclick=async()=>{ if(!S.kb) return; if(!confirm("Reset de fábrica do teclado? Isso apaga todas as configurações (o driver espera 6 s).")) return; await S.kb.send(CMD.FACTORY); toast("reset enviado — reconecte em 6 s"); };
+window.addEventListener("keydown",e=>{ if($("modal").classList.contains("on")||e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA") return; const k=byCode[e.code]; if(k&&document.querySelector("#page-test.on")){ e.preventDefault(); } });
+if(navigator.hid){ navigator.hid.addEventListener("disconnect",e=>{ if(S.kb&&S.kb.dev===e.device){ S.kb=null; $("devSub").textContent="desconectado"; log("teclado desconectado","err"); showPage("devices"); } });
+  navigator.hid.addEventListener("connect",e=>{ if(!S.kb&&e.device.vendorId===VID) setTimeout(autoConnect,800); }); } else log("WebHID indisponível — use Chrome/Edge","err");
+
+
+/* ===================== iluminação ===================== */
+let CUSTOM_MODE=0; // tabela de modos do driver original (fcn.00437c70): 0 = Custom Light, 255 = desligado
+try{ localStorage.removeItem("redragon_custom_mode"); }catch(e){}
+const LIGHT_MODES={0:"Custom Light (cores por tecla)",1:"Spectrum",2:"Staircase",3:"Static",4:"Breathing",5:"Hundred Flowers",6:"Wave",7:"Vertical wave",8:"Fountain",9:"Galaxy",10:"Rotation",17:"Tide",18:"Sea wave",19:"Ripple",20:"Constant Ripple",21:"Single point",22:"Grid",23:"Piano",24:"Flowing light",25:"Falling rain",32:"Starlight",33:"Fireworks",34:"Wave Band",128:"Musical Rhythm",255:"Desligado"};
+$("lMode").innerHTML=Object.entries(LIGHT_MODES).map(([i,n])=>`<option value="${i}">${i} · ${n}</option>`).join("");
+S.rgb=new Uint8Array(NUM_KEYS*3); S.paint=new Set();
+function lightToUi(){ const c=S.cfg; $("lMode").value=c[8]; $("lBright").value=c[9]; $("lSpeed").value=4-c[10]; $("lDir").value=c[11]; $("lBrightV").textContent=c[9]; $("lSpeedV").textContent=4-c[10]; $("lDirV").textContent=c[11]; $("lColorful").classList.toggle("on",!!c[12]);
+  const hx="#"+[c[14],c[15],c[16]].map(x=>x.toString(16).padStart(2,"0")).join(""); $("lColor").value=hx; $("lColorHex").value=hx.toUpperCase(); }
+function lightFromUi(){ const c=S.cfg; c[8]=+$("lMode").value; c[9]=clamp(+$("lBright").value,0,100); c[10]=4-clamp(+$("lSpeed").value,0,4); c[11]=clamp(+$("lDir").value,0,3); c[12]=$("lColorful").classList.contains("on")?1:0;
+  const hx=$("lColor").value; c[14]=parseInt(hx.slice(1,3),16); c[15]=parseInt(hx.slice(3,5),16); c[16]=parseInt(hx.slice(5,7),16); }
+$("lColorful").onclick=()=>$("lColorful").classList.toggle("on");
+["lBright","lSpeed","lDir"].forEach(id=>{ $(id).oninput=()=>{ $(id+"V").textContent=$(id).value; }; }); $("lColor").oninput=()=>{ $("lColorHex").value=$("lColor").value.toUpperCase(); }; $("lColor").onchange=()=>{ if(S.lsel.size) paintSelection(); }; $("lColorHex").onchange=()=>{ if(/^#?[0-9a-f]{6}$/i.test($("lColorHex").value)) $("lColor").value="#"+$("lColorHex").value.replace("#",""); };
+$("btnLightApply").onclick=async()=>{ if(!S.kb) return toast("conecte o teclado"); pushUndo("modo de luz "+$("lMode").value); lightFromUi(); try{ await S.kb.writeCfg(S.profile,S.cfg); $("cfgHex").textContent=hex(S.cfg); toast("modo de luz aplicado"); log("luz: "+hex(S.cfg.subarray(8,17))); }catch(e){ alert(e.message);} };
+const LEDMAP_LS="redragon_ledmap_v1"; const ZONES=[["ZL","Lateral esquerda"],["ZR","Lateral direita"],["ZBAR","Barra das setas"]];
+S.led={}; S.lsel=new Set(); // seleção na página de luz (labels de teclas e ids de zona)
+function loadLed(){ try{ const m=JSON.parse(localStorage.getItem(LEDMAP_LS)||"{}"); S.led={}; if(m.L) S.led.ZL=m.L; if(m.R) S.led.ZR=m.R; if(m.BAR) S.led.ZBAR=m.BAR; ["ZL","ZR","ZBAR"].forEach(z=>{ if(m[z]) S.led[z]=m[z]; }); }catch(e){ S.led={}; } }
+function saveLed(){ try{ localStorage.setItem(LEDMAP_LS,JSON.stringify(S.led)); }catch(e){} }
+function ledsOf(label){ if(ZONES.some(z=>z[0]===label)) return S.led[label]||[]; const k=S.keys.find(x=>x.label===label); return (k&&k.idx>=0)?[k.idx]:[]; }
+function rgbCss(i){ return `rgb(${S.rgb[i*3]},${S.rgb[i*3+1]},${S.rgb[i*3+2]})`; } function lum(i){ return S.rgb[i*3]*.3+S.rgb[i*3+1]*.59+S.rgb[i*3+2]*.11; }
+function setRgb(i,hx){ S.rgb[i*3]=parseInt(hx.slice(1,3),16); S.rgb[i*3+1]=parseInt(hx.slice(3,5),16); S.rgb[i*3+2]=parseInt(hx.slice(5,7),16); }
+function zoneClick(id){ if(S.ledPick){ S.ledPick(id); return; } const leds=ledsOf(id); if(!leds.length) return toast("zona ainda não identificada (Mapear pelas luzes)"); if(S.lsel.has(id)){ S.lsel.delete(id); } else { S.lsel.add(id); pushUndo(`pintar ${id} ${$("lColor").value}`); leds.forEach(i=>setRgb(i,$("lColor").value)); } paintRefresh(); }
+function zoneRefresh(){ document.querySelectorAll(".zone").forEach(z=>{ const id=z.dataset.z; const leds=ledsOf(id); const c=leds.length?rgbCss(leds[0]):"#1b2330"; z.style.background=c; z.style.boxShadow=(S.lsel.has(id)?"0 0 0 2px var(--accent)":"")+(leds.length&&lum(leds[0])>20?", 0 0 12px "+c:""); z.style.opacity=leds.length?1:.5; z.title=(ZONES.find(x=>x[0]===id)||[])[1]+(leds.length?" · LEDs "+leds.join(","):" · não identificada"); });
+  const box=$("zones"); box.innerHTML=""; ZONES.forEach(([id,name])=>{ const leds=ledsOf(id); const d=document.createElement("div"); const c=leds.length?`rgb(${S.rgb[leds[0]*3]},${S.rgb[leds[0]*3+1]},${S.rgb[leds[0]*3+2]})`:"#253141";
+    d.style.cssText=`width:${id==="BAR"?220:60}px;height:${id==="BAR"?22:120}px;border-radius:6px;background:${c};display:grid;place-items:center;font-size:11px;cursor:pointer;border:1px solid #46556a;color:#fff;text-shadow:0 0 3px #000;opacity:${leds.length?1:.45}`; d.textContent=name+(leds.length?` (${leds.length})`:" ?"); d.title=leds.join(",");
+    d.style.outline=S.lsel.has(id)?"2px solid var(--accent)":"none";
+    d.onclick=()=>zoneClick(id); box.appendChild(d); });
+  const n=ZONES.reduce((a,[id])=>a+ledsOf(id).length,0); $("ledMapInfo").textContent=n?`${n} LEDs extras mapeados`:"laterais/barra ainda não identificadas"; }
+async function ledIdentify(){ if(!S.kb) return toast("conecte o teclado"); const backup=Uint8Array.from(S.rgb); const used=new Set(S.keys.map(k=>k.idx)); const todo=[]; for(let n=0;n<NUM_KEYS;n++) if(!used.has(n)) todo.push(n); let p=0; let i=todo[0]; const box=$("modalBox"); $("modal").classList.add("on"); const newmap={};
+  const light=async()=>{ S.rgb.fill(0); setRgb(i,"#ffffff"); try{ await sendColors(); }catch(e){} };
+  const assign=async(label)=>{ if(label){ (newmap[label]=newmap[label]||[]).push(i); } p++; if(p>=todo.length) return finish(); i=todo[p]; await light(); render(); };
+  const finish=async()=>{ ZONES.forEach(([id])=>{ if(newmap[id]) S.led[id]=newmap[id]; }); Object.keys(newmap).forEach(l=>{ if(!ZONES.some(z=>z[0]===l)) S.led[l]=[...new Set([...(ledsOf(l)),...newmap[l]])]; }); saveLed(); S.rgb=backup; paintRefresh(); try{ await sendColors(); }catch(e){} $("modal").classList.remove("on"); $("modal").style.pointerEvents=""; $("modal").style.background=""; box.style.position=""; box.style.right=""; box.style.bottom=""; box.style.width=""; toast("mapa de LEDs salvo"); S.ledPick=null; };
+  const render=()=>{ box.innerHTML=`<h3 style="margin:0 0 8px">Identificar LEDs extras — ${p+1} de ${todo.length} (LED ${i})</h3><p class="hint" style="text-align:left">O LED ${i} está aceso em branco (os outros apagados). <b>Clique na tecla que acendeu no desenho atrás desta janela</b>, ou escolha abaixo.</p>
+      <div class="bottombar" style="justify-content:flex-start">${ZONES.map(([id,n])=>`<button data-z="${id}">${n}</button>`).join("")}<button data-z="">Nada acendeu / pular</button><button id="ledBack">Voltar 1</button><button id="ledDone" class="warn">Terminar agora</button></div>`;
+    box.querySelectorAll("button[data-z]").forEach(b=>b.onclick=()=>assign(b.dataset.z)); $("ledBack").onclick=async()=>{ if(p>0){ p--; i=todo[p]; Object.keys(newmap).forEach(k=>{ newmap[k]=newmap[k].filter(x=>x!==i); if(!newmap[k].length) delete newmap[k]; }); await light(); render(); } }; $("ledDone").onclick=finish; };
+  $("modal").style.pointerEvents="none"; box.style.pointerEvents="auto"; $("modal").style.background="transparent"; box.style.position="fixed"; box.style.right="20px"; box.style.bottom="20px"; box.style.width="520px";
+  S.ledPick=label=>assign(label); await light(); render();
+}
+$("customModeN").value=CUSTOM_MODE; $("customModeN").onchange=()=>{ CUSTOM_MODE=clamp(+$("customModeN").value,0,255); try{ localStorage.setItem("redragon_custom_mode",CUSTOM_MODE); }catch(e){} toast("modo custom = "+CUSTOM_MODE); };
+$("btnTryModes").onclick=async()=>{ if(!S.kb) return toast("conecte o teclado"); if(!confirm("Vai gravar as cores atuais na memória permanente (0xDD) e trocar o modo de luz de 0 a 25, 4 s cada. Anote em qual número aparecem exatamente as suas cores por tecla — esse é o modo custom. Continuar?")) return; const bak=Uint8Array.from(S.cfg);
+  try{ await S.kb.send(CMD.BEGIN); await S.kb.writeBlock(0xDD,S.profile*0x200,S.rgb); await S.kb.send(CMD.END); for(let m=0;m<=25;m++){ S.cfg[8]=m; if(S.cfg[9]<10) S.cfg[9]=100; await S.kb.writeCfg(S.profile,S.cfg); lightToUi(); toast("modo "+m); log("testando modo "+m); await sleep(4000); } }catch(e){ alert(e.message);} S.cfg=bak; try{ await S.kb.writeCfg(S.profile,S.cfg); }catch(e){} lightToUi(); const n=prompt("Em qual número apareceram as suas cores por tecla? (deixe vazio se nenhum)"); if(n!==null&&n!==""&&!isNaN(+n)){ CUSTOM_MODE=+n; $("customModeN").value=n; try{ localStorage.setItem("redragon_custom_mode",CUSTOM_MODE); }catch(e){} toast("modo custom = "+n); } };
+$("btnLedMapClear").onclick=()=>{ if(confirm("Apagar laterais/barra?")){ S.led={}; saveLed(); paintRefresh(); } };
+function extrasRefresh(){ return; const used=new Set(S.keys.map(k=>k.idx)); const box=$("extraLeds"); box.innerHTML="";
+  for(let i=0;i<NUM_KEYS;i++){ if(used.has(i)) continue; const d=document.createElement("div"); d.textContent=i; d.title="LED "+i; d.style.cssText=`width:34px;height:26px;border-radius:4px;display:grid;place-items:center;font-size:10px;cursor:pointer;background:rgb(${S.rgb[i*3]},${S.rgb[i*3+1]},${S.rgb[i*3+2]});color:#fff;text-shadow:0 0 2px #000;border:1px solid #333`;
+    d.onclick=()=>{ pushUndo(); const hx=$("lColor").value; S.rgb[i*3]=parseInt(hx.slice(1,3),16); S.rgb[i*3+1]=parseInt(hx.slice(3,5),16); S.rgb[i*3+2]=parseInt(hx.slice(5,7),16); paintRefresh(); }; box.appendChild(d); } }
+async function sendColors(forceCustom=true,persist=true){ if(!S.kb) return toast("conecte o teclado"); await S.kb.send(CMD.BEGIN); await S.kb.writeBlock(0x0B,S.profile*0x200,S.rgb); await S.kb.send(CMD.END);
+  if(persist){ // armazenamento permanente das cores por tecla (driver: cmd 0xDD, endereço = led*3, sem offset de perfil)
+    try{ await S.kb.send(CMD.BEGIN); await S.kb.writeBlock(0xDD,0,S.rgb); await S.kb.send(CMD.END); const back=await S.kb.readBlock(0xDE,0,NUM_KEYS*3); const nz=back.reduce((n,v)=>n+(v?1:0),0); log(`0xDD gravado; leitura 0xDE: ${nz} bytes não-zero (esperado ${S.rgb.reduce((n,v)=>n+(v?1:0),0)})`); }catch(e){ log("0xDD: "+e.message,"err"); } }
+  if(forceCustom){ let ch=false; if(S.cfg[8]!==CUSTOM_MODE){ S.cfg[8]=CUSTOM_MODE; ch=true; log(`modo de luz trocado para ${CUSTOM_MODE} (custom) para mostrar as cores por tecla`); } if(S.cfg[9]<10){ S.cfg[9]=100; ch=true; toast("brilho estava 0 — subi para 100"); } if(ch){ await S.kb.writeCfg(S.profile,S.cfg); lightToUi(); } } }
+function paintRefresh(){ zoneRefresh(); S.keys.forEach(k=>k.els.forEach(({el,mode})=>{ if(mode!=="light") return; const leds=ledsOf(k.label); const i=leds.length?leds[0]:-1; const ok=i>=0; const c=ok?rgbCss(i):"#1b2330"; const L=ok?lum(i):0; el.style.background=ok&&L>8?`radial-gradient(circle at 50% 60%, ${c} 0%, color-mix(in srgb, ${c} 55%, #0b0d11) 100%)`:"#1b2330"; el.classList.toggle("unmapped",!ok); el.classList.toggle("sel",S.lsel.has(k.label)); el.style.boxShadow=(S.lsel.has(k.label)?"0 0 0 2px var(--accent)":"0 0 0 0 transparent")+(L>8?`, 0 0 ${8+L/12}px ${c}`:""); el.querySelector(".lab").style.textShadow=L>8?"0 0 4px #000":""; el.querySelector(".sub").textContent=""; el.querySelector(".lab").style.color=(ok&&lum(i)>150)?"#111":"#fff"; })); }
+function paintKey(k){ if(S.ledPick){ S.ledPick(k.label); return; } const leds=ledsOf(k.label); if(!leds.length){ toast("tecla sem índice — vamos achar agora"); return singleMap(k); }
+  if(S.lsel.has(k.label)){ S.lsel.delete(k.label); } else { S.lsel.add(k.label); pushUndo(`pintar ${k.label} ${$("lColor").value}`); leds.forEach(i=>setRgb(i,$("lColor").value)); } paintRefresh(); }
+function paintSelection(){ if(!S.lsel.size) return toast("selecione teclas ou zonas"); pushUndo(`pintar ${S.lsel.size} item(ns) ${$("lColor").value}`); S.lsel.forEach(l=>ledsOf(l).forEach(i=>setRgb(i,$("lColor").value))); paintRefresh(); }
+$("btnPaintSel").onclick=paintSelection; $("btnLightOff").onclick=async()=>{ pushUndo("apagar tudo"); S.rgb.fill(0); paintRefresh(); try{ await sendColors(); toast("tudo apagado"); }catch(e){ alert(e.message);} };
+$("btnLightOffKeys").onclick=async()=>{ pushUndo("apagar teclas"); const keep=new Set(ZONES.flatMap(([id])=>ledsOf(id))); for(let i=0;i<NUM_KEYS;i++){ if(!keep.has(i)){ S.rgb[i*3]=S.rgb[i*3+1]=S.rgb[i*3+2]=0; } } paintRefresh(); try{ await sendColors(); toast("teclas apagadas, laterais/barra mantidas"); }catch(e){ alert(e.message);} }; $("btnLSelAll").onclick=()=>{ S.lsel=new Set([...S.keys.map(k=>k.label),...ZONES.map(z=>z[0])].filter(l=>ledsOf(l).length)); paintRefresh(); }; $("btnLSelNone").onclick=()=>{ S.lsel.clear(); paintRefresh(); };
+
+$("btnLightRead").onclick=async()=>{ if(!S.kb) return toast("conecte o teclado"); try{ pushUndo("ler luz do teclado"); S.cfg=await S.kb.readCfg(S.profile); cfgToUi(); const a=await S.kb.readBlock(0x0A,S.profile*0x200,NUM_KEYS*3); let b=null; try{ b=await S.kb.readBlock(0xDE,0,NUM_KEYS*3); }catch(e){ log("0xDE: "+e.message,"err"); }
+  const nz=x=>x?x.reduce((n,v)=>n+(v?1:0),0):-1; log(`cores: 0x0A tem ${nz(a)} bytes não-zero, 0xDE tem ${nz(b)} · modo=${S.cfg[8]} brilho=${S.cfg[9]}`); S.rgb=nz(a)?a:(b&&nz(b)>0?b:a); paintRefresh(); toast("modo e cores lidos do teclado"); }catch(e){ alert(e.message);} };
+$("btnLightSend").onclick=async()=>{ try{ await sendColors(); toast("cores enviadas"); }catch(e){ alert(e.message);} };
+
+/* ===================== preview de efeitos ===================== */
+let previewOn=true; $("tgPreview").onclick=()=>{ previewOn=!previewOn; $("tgPreview").classList.toggle("on",previewOn); if(!previewOn) paintRefresh(); };
+const hsv=(h,s,v)=>{ h=((h%1)+1)%1; const i=Math.floor(h*6), f=h*6-i, p=v*(1-s), q=v*(1-f*s), t=v*(1-(1-f)*s); const [r,g,b]=[[v,t,p],[q,v,p],[p,v,t],[p,q,v],[t,p,v],[v,p,q]][i%6]; return [r*255,g*255,b*255]; };
+const ripples=[]; // {x,y,t}
+function previewFrame(){ requestAnimationFrame(previewFrame); if(!previewOn||!document.querySelector("#page-light.on")) return;
+  const c=S.cfg; const mode=c[8]; if(mode===CUSTOM_MODE) return; // custom: cores pintadas
+  const bright=(c[9]||0)/100, speed=(4-c[10])/4, dir=c[11], colorful=!!c[12], base=[c[14],c[15],c[16]]; const t=performance.now()/1000*(0.3+speed*1.2);
+  const baseH=(()=>{ const [r,g,b]=base.map(x=>x/255); const mx=Math.max(r,g,b),mn=Math.min(r,g,b); if(mx===mn) return 0; const d=mx-mn; let h= mx===r?((g-b)/d)%6: mx===g?(b-r)/d+2:(r-g)/d+4; return (h/6+1)%1; })();
+  const names={255:"off",3:"static",4:"breathing",1:"spectrum",6:"wave",7:"vwave",19:"ripple",20:"cripple",24:"flow",32:"star",2:"stair",5:"flowers",8:"fountain",9:"galaxy",10:"rotation",17:"tide",18:"sea",34:"band",33:"star",25:"flow",21:"ripple",22:"static",23:"static",128:"breathing"};
+  const nm=names[mode]||"static";
+  const colorAt=(x,y,k)=>{ let rgb=[0,0,0]; const pulse=(Math.sin(t*2)+1)/2; k=k||{col:x*18,row:y*6};
+    switch(nm){ case "off": rgb=[0,0,0]; break; case "static": rgb=colorful?hsv(x,1,1):base; break; case "breathing": rgb=(colorful?hsv(t*0.2,1,1):base).map(v=>v*pulse); break; case "spectrum": rgb=hsv(t*0.15,1,1); break;
+      case "wave": case "rainbow": rgb=hsv(x*1.2-(dir===1?-t:t)*0.5,1,1); break; case "rrainbow": rgb=hsv(x*1.2+t*0.5,1,1); break; case "vwave": case "tide": case "sea": rgb=hsv(y*0.8-t*0.5,1,1); break;
+      case "stair": rgb=hsv((x+y)*0.8-t*0.5,1,1); break; case "rotation": rgb=hsv(Math.atan2(y-0.5,x-0.5)/(2*Math.PI)-t*0.3,1,1); break; case "galaxy": case "fountain": rgb=hsv(Math.hypot(x-0.5,(y-0.5)*0.4)*2-t*0.5,1,1); break;
+      case "flow": case "band": { const d=Math.abs(((x-(t*0.4)%1.4)+1.4)%1.4-0.2); rgb=(colorful?hsv(x,1,1):base).map(v=>v*Math.max(0,1-d*4)); break; }
+      case "star": case "flowers": { const r=(Math.sin(t*1.7+k.col*7.3+k.row*3.1)+1)/2; rgb=(colorful?hsv((k.col*0.13+k.row*0.21)%1,1,1):base).map(v=>v*Math.pow(r,3)); break; }
+      case "ripple": case "cripple": { let a=nm==="cripple"?0.15:0; for(const rp of ripples){ const age=(performance.now()-rp.t)/1000; const d=Math.hypot((x-rp.x)*2.8,(y-rp.y)); const ring=Math.abs(d-age*(0.6+speed*0.8)); a=Math.max(a,Math.max(0,1-ring*7)*(1-age/2)); } rgb=(colorful?hsv(x,1,1):base).map(v=>v*a); break; }
+      default: rgb=colorful?hsv(x,1,1):base; }
+    return rgb.map(v=>Math.round(Math.max(0,Math.min(255,v))*bright)); };
+  S.keys.forEach(k=>{ k.els.forEach(({el,mode:m})=>{ if(m!=="light") return; const x=(k.col+k.w/2)/18.3, y=k.row/6.45; const rgb=colorAt(x,y,k); const cc=`rgb(${rgb})`; const L=rgb[0]*.3+rgb[1]*.59+rgb[2]*.11;
+    el.style.background=L>8?`radial-gradient(circle at 50% 60%, ${cc} 0%, color-mix(in srgb, ${cc} 55%, #0b0d11) 100%)`:"#1b2330"; el.style.boxShadow=(S.lsel.has(k.label)?"0 0 0 2px var(--accent)":"0 0 0 0 transparent")+(L>8?`, 0 0 ${8+L/12}px ${cc}`:""); el.querySelector(".lab").style.color=L>150?"#111":"#fff"; }); });
+  document.querySelectorAll(".zone").forEach(z=>{ const id=z.dataset.z; const [x,y]=id==="ZL"?[0,0.5]:id==="ZR"?[1,0.5]:[0.9,0.55]; const rgb=colorAt(x,y); const cc=`rgb(${rgb})`; const L=rgb[0]*.3+rgb[1]*.59+rgb[2]*.11; z.style.background=cc; z.style.boxShadow=(S.lsel.has(id)?"0 0 0 2px var(--accent)":"0 0 0 0 transparent")+(L>8?`, 0 0 12px ${cc}`:""); });
+  const now=performance.now(); for(let i=ripples.length-1;i>=0;i--) if(now-ripples[i].t>2500) ripples.splice(i,1);
+}
+previewFrame();
+["lMode","lBright","lSpeed","lDir","lColor"].forEach(id=>{ const f=()=>{ lightFromUi(); if(S.cfg[8]===CUSTOM_MODE) paintRefresh(); }; $(id).addEventListener("input",f); $(id).addEventListener("change",f); }); $("lColorful").addEventListener("click",()=>lightFromUi());
+
+/* ===================== animação por software das cores enviadas ===================== */
+const ANIM={on:false,t0:0,frames:0,pressT:{}};
+function keyXY(i){ const k=S.keys.find(x=>x.idx===i); return k?[(k.col+k.w/2)/18.3,k.row/6.45]:[0.5,0.5]; }
+async function animLoop(){ if(!ANIM.on||!S.kb){ ANIM.on=false; return; } const mode=$("aMode").value, br=(+$("aBright").value)/100, sp=(+$("aSpeed").value)/5, base=(+$("aBase").value)/100; const t=(performance.now()-ANIM.t0)/1000*sp; const out=new Uint8Array(NUM_KEYS*3);
+  for(let i=0;i<NUM_KEYS;i++){ const r=S.rgb[i*3],g=S.rgb[i*3+1],b=S.rgb[i*3+2]; if(!(r|g|b)) continue; let f=1; const [x,y]=keyXY(i);
+    switch(mode){ case "breath": f=(Math.sin(t*2)+1)/2*0.9+0.1; break; case "wave": f=(Math.sin((x*2-t)*Math.PI)+1)/2*0.9+0.1; break; case "twinkle": f=Math.pow((Math.sin(t*3+i*1.7)+1)/2,3)*0.9+0.1; break;
+      case "reactive": { const pt=ANIM.pressT[i]; const age=pt?(performance.now()-pt)/1000:9; f=base+(1-base)*Math.max(0,1-age*sp*0.8); break; }
+      case "reactive_off": { const pt=ANIM.pressT[i]; const age=pt?(performance.now()-pt)/1000:9; f=1-Math.max(0,1-age*sp*0.8)*(1-base); break; }
+      case "ripple": { let a=base; for(const rp of ripples){ const age=(performance.now()-rp.t)/1000; const d=Math.hypot((x-rp.x)*2.8,(y-rp.y)); const ring=Math.abs(d-age*(0.5+sp*0.4)); a=Math.max(a,Math.max(0,1-ring*7)*(1-age/2)); } f=a; break; }
+      default: f=1; }
+    f*=br; out[i*3]=r*f; out[i*3+1]=g*f; out[i*3+2]=b*f; }
+  try{ await S.kb.send(CMD.BEGIN); await S.kb.writeBlock(0x0B,S.profile*0x200,out); await S.kb.send(CMD.END); ANIM.frames++; if(ANIM.frames%10===0) $("animInfo").textContent=`${(ANIM.frames/((performance.now()-ANIM.t0)/1000)).toFixed(1)} fps`; }catch(e){ log("animação: "+e.message,"err"); }
+  if(ANIM.on) setTimeout(animLoop, mode==="none"?500:0); }
+if($("btnAnimStart")) $("btnAnimStart").onclick=async()=>{ if(!S.kb) return toast("conecte o teclado"); if(S.cfg[8]!==CUSTOM_MODE||S.cfg[9]<10){ S.cfg[8]=CUSTOM_MODE; if(S.cfg[9]<10) S.cfg[9]=100; try{ await S.kb.writeCfg(S.profile,S.cfg); lightToUi(); }catch(e){} } ANIM.on=true; ANIM.t0=performance.now(); ANIM.frames=0; animLoop(); toast("animação iniciada"); };
+if($("btnAnimStop")) $("btnAnimStop").onclick=async()=>{ ANIM.on=false; $("animInfo").textContent="parada"; try{ await sendColors(false,true); }catch(e){} };
+
+/* ===================== calibração ===================== */
+S.cal={on:false,done:new Set(),sel:new Set()};
+function calRefresh(){ S.keys.forEach(k=>k.els.forEach(({el,mode})=>{ if(mode!=="cal") return; el.classList.toggle("sel",S.cal.sel.has(k)); el.classList.toggle("pressed",S.cal.done.has(k.usage)); el.classList.toggle("unmapped",!k.usage); }));
+  const n=S.cal.sel.size, d=[...S.cal.sel].filter(k=>S.cal.done.has(k.usage)).length; $("calInfo").textContent=S.cal.on?`calibrando: ${d}/${n} teclas no fundo`:(n?`${n} tecla(s) selecionada(s)`:""); }
+$("btnCalAll").onclick=()=>{ S.cal.sel=new Set(S.keys.filter(k=>k.usage)); calRefresh(); }; $("btnCalNone").onclick=()=>{ S.cal.sel.clear(); calRefresh(); };
+$("btnCalStart").onclick=async()=>{ if(!S.kb) return toast("conecte o teclado"); if(!S.cal.sel.size) return toast("selecione as teclas primeiro"); if(!confirm(`Entrar no modo de calibração e calibrar ${S.cal.sel.size} tecla(s)? Pressione cada uma até o fundo e depois clique em Concluir.`)) return;
+  try{ await S.kb.send(0xA8); S.cal.on=true; S.cal.done.clear(); calRefresh(); $("calLog").innerHTML=`<div class="inf">${new Date().toLocaleTimeString()}  modo de calibração iniciado — ${S.cal.sel.size} tecla(s) selecionada(s)</div>`; toast("calibrando — pressione as teclas selecionadas até o fundo"); log("calibração iniciada (0xA8)"); }catch(e){ alert(e.message);} };
+$("btnCalStop").onclick=async()=>{ if(!S.kb) return; try{ await S.kb.send(0xA9); S.cal.on=false; calRefresh(); toast("calibração concluída"); log("calibração concluída (0xA9)"); await readAll(); }catch(e){ alert(e.message);} };
+
+loadMap(); loadLed(); renderHistory(); buildKeyboard("kbwrap","edit"); buildKeyboard("kbwrap4","light"); buildKeyboard("kbwrap5","cal"); paintRefresh(); buildKeyboard("kbwrap2","test"); buildKeyboard("kbwrap3","map"); refresh(); drawPanel();
+showPage(navigator.hid?"devices":"analog"); autoConnect();
+</script>
+</body>
+</html>
